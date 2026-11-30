@@ -1190,11 +1190,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -1730,7 +1730,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
+  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -4034,7 +4034,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/checamos-live-flavio-bolsonaro/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Nós estamos no Rio de Janeiro, e fomos impedidos [de ir ao debate] por causa de uma censura e uma interferência do Poder Judiciário.",
+  "afirmacao": "Você [Lula] que é o pai do tigrinho",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-02",
   "checador": "Aos Fatos",
@@ -4183,7 +4183,7 @@
   "data_afirmacao": "2026-09-28",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Portal g1 não noticiou que Lula participou de ritual de candomblé no Planalto; imagem foi gerada por IA",
+  "titulo": "Portal g1 não noticiou que Lula participou de ritual de candomblé ...",
   "data_checagem": "2026-10-01",
   "url": "https://checamos.afp.com/doc.afp.com.C9Z72T3"
  },
@@ -4195,7 +4195,7 @@
   "data_afirmacao": "2026-09-29",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Flávio Bolsonaro não levantou figura de Trump como “santo”; imagem foi gerada por IA",
+  "titulo": "Flávio Bolsonaro não levantou figura de Trump como “santo ...",
   "data_checagem": "2026-10-01",
   "url": "https://checamos.afp.com/doc.afp.com.C9YX4WE"
  },
@@ -5767,7 +5767,7 @@
   "data_afirmacao": "2026-10-01",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Vídeo manipula voz de Romário para simular que ele criticou Lula por fim das bets",
+  "titulo": "Vídeo manipula voz de Romário para simular que ele criticou Lula ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/romario-diz-que-lula-deu-tiro-no-pe-ao-proibir-bets-falso/"
  },
@@ -6163,7 +6163,7 @@
   "data_afirmacao": "2026-10-01",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Montagem altera título de notícia para atribuir a Janja a frase ‘nem Deus tira eleição de Lula’",
+  "titulo": "Montagem altera título de notícia para atribuir a Janja a frase 'nem ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/janja-nem-deus-tira-essa-eleicao-de-lula-falso/"
  },
