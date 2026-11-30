@@ -1,5 +1,53 @@
 [
  {
+  "id": "https://observador.pt/factchecks/fact-check-video-mostra-prisioneiros-a-festejar-vitoria-de-lula-da-silva-numa-cadeia/",
+  "termo": "Lula",
+  "afirmacao": "Presídios comemoram vitória de Lula.",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-10-26",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Fact Check. Vídeo mostra prisioneiros a festejar vitória de Lula da ...",
+  "data_checagem": "2026-11-30",
+  "url": "https://observador.pt/factchecks/fact-check-video-mostra-prisioneiros-a-festejar-vitoria-de-lula-da-silva-numa-cadeia/"
+ },
+ {
+  "id": "https://observador.pt/factchecks/fact-check-ha-12-paises-que-nao-reconhecem-a-vitoria-de-lula-da-silva-nas-eleicoes-do-brasil/",
+  "termo": "Lula",
+  "afirmacao": "12 países que não reconheceram a 'vitória' de Lula",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-11-04",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Fact Check. Há 12 países que não reconhecem a vitória de Lula da ...",
+  "data_checagem": "2026-11-30",
+  "url": "https://observador.pt/factchecks/fact-check-ha-12-paises-que-nao-reconhecem-a-vitoria-de-lula-da-silva-nas-eleicoes-do-brasil/"
+ },
+ {
+  "id": "https://observador.pt/factchecks/fact-check-comunicado-oficial-acusa-lula-da-silva-de-ter-conspirado-com-o-irao-contra-os-eua/",
+  "termo": "Lula",
+  "afirmacao": "Um comunicado oficial acaba de ser divulgado confirmando que Lula da Silva conspirou contra os EUA na reunião com o Irão.",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-11-13",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Fact Check. \"Comunicado oficial\" acusa Lula da Silva de ter ...",
+  "data_checagem": "2026-11-30",
+  "url": "https://observador.pt/factchecks/fact-check-comunicado-oficial-acusa-lula-da-silva-de-ter-conspirado-com-o-irao-contra-os-eua/"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.D93J3ZQ",
+  "termo": "Lula",
+  "afirmacao": "Lula foi recebido com ovada em São Bernardo do Campo",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-11-26",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Vídeo de protesto na Albânia circula como se mostrasse Lula ...",
+  "data_checagem": "2026-11-30",
+  "url": "https://checamos.afp.com/doc.afp.com.D93J3ZQ"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/tumulo-presidente-lula/",
   "termo": "Lula",
   "afirmacao": "Túmulo do Luiz Inácio Lula da Silva",
@@ -4034,7 +4082,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/checamos-live-flavio-bolsonaro/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Você [Lula] que é o pai do tigrinho",
+  "afirmacao": "Nós estamos no Rio de Janeiro, e fomos impedidos [de ir ao debate] por causa de uma censura e uma interferência do Poder Judiciário.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-02",
   "checador": "Aos Fatos",
@@ -4071,8 +4119,8 @@
   "id": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/video-de-xuxa-criticando-declaracao-sobre-menores-e-de-2022-e-foi-direcionado-a-bolsonaro/",
   "termo": "Lula",
   "afirmacao": "Xuxa se revolta contra Lula e pede para brasileiros não votarem nele",
-  "quem_disse": "redes sociais",
-  "data_afirmacao": "2026-09-30",
+  "quem_disse": "Redes Sociais",
+  "data_afirmacao": "2026-10-02",
   "checador": "Projeto Comprova",
   "selo": "Falso",
   "titulo": "Vídeo de Xuxa criticando declaração sobre menores é de 2022 e foi direcionado a Bolsonaro",
@@ -5475,8 +5523,8 @@
   "id": "https://www.estadao.com.br/estadao-verifica/video-xuxa-critica-declaracao-menores-2022-bolsonaro/",
   "termo": "Lula",
   "afirmacao": "Xuxa se revolta contra Lula e pede para brasileiros não votarem nele",
-  "quem_disse": "redes sociais",
-  "data_afirmacao": "2026-09-30",
+  "quem_disse": "Redes Sociais",
+  "data_afirmacao": "2026-10-02",
   "checador": "Estadão",
   "selo": "Falso",
   "titulo": "Vídeo de Xuxa criticando declaração sobre menores é de 2022 e foi direcionado a Bolsonaro",
@@ -5554,6 +5602,18 @@
   "titulo": "Vídeo que mostra multidão de apoio a Lula no 7 de Setembro foi ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/video-multidao-lula-7-de-setembro-inteligencia-artificial/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/video-mostra-cobranca-por-auxilio-em-pernambuco-nao-manifestacao-contra-lula/",
+  "termo": "Lula",
+  "afirmacao": "Vídeo mostra protesto após o governo federal cortar mais de 50 mil auxílios no Nordeste",
+  "quem_disse": "Boatos de redes sociais",
+  "data_afirmacao": "2026-11-30",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Vídeo mostra cobrança por auxílio em Pernambuco, não ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/video-mostra-cobranca-por-auxilio-em-pernambuco-nao-manifestacao-contra-lula/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/video-mendonca-critica-apoio-grupo-terrorista-2024-nao-atual/",
