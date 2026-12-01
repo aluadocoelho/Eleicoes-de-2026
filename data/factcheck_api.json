@@ -7,7 +7,7 @@
   "data_afirmacao": "2026-10-26",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. Vídeo mostra prisioneiros a festejar vitória de Lula da ...",
+  "titulo": "Fact Check. Vídeo mostra prisioneiros a festejar vitória de Lula da Silva numa cadeia?",
   "data_checagem": "2026-11-30",
   "url": "https://observador.pt/factchecks/fact-check-video-mostra-prisioneiros-a-festejar-vitoria-de-lula-da-silva-numa-cadeia/"
  },
@@ -19,7 +19,7 @@
   "data_afirmacao": "2026-11-04",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. Há 12 países que não reconhecem a vitória de Lula da ...",
+  "titulo": "Fact Check. Há 12 países que não reconhecem a vitória de Lula da Silva nas eleições do Brasil?",
   "data_checagem": "2026-11-30",
   "url": "https://observador.pt/factchecks/fact-check-ha-12-paises-que-nao-reconhecem-a-vitoria-de-lula-da-silva-nas-eleicoes-do-brasil/"
  },
@@ -31,7 +31,7 @@
   "data_afirmacao": "2026-11-13",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. \"Comunicado oficial\" acusa Lula da Silva de ter ...",
+  "titulo": "Fact Check. \"Comunicado oficial\" acusa Lula da Silva de ter conspirado com o Irão contra os EUA?",
   "data_checagem": "2026-11-30",
   "url": "https://observador.pt/factchecks/fact-check-comunicado-oficial-acusa-lula-da-silva-de-ter-conspirado-com-o-irao-contra-os-eua/"
  },
@@ -43,7 +43,7 @@
   "data_afirmacao": "2026-11-26",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Vídeo de protesto na Albânia circula como se mostrasse Lula ...",
+  "titulo": "Vídeo de protesto na Albânia circula como se mostrasse Lula hostilizado em São Bernardo do Campo",
   "data_checagem": "2026-11-30",
   "url": "https://checamos.afp.com/doc.afp.com.D93J3ZQ"
  },
@@ -61,7 +61,7 @@
  },
  {
   "id": "https://www.aosfatos.org/noticias/trump-investigacao-eleicoes-brasileiras/",
-  "termo": "Flávio Bolsonaro",
+  "termo": "Lula",
   "afirmacao": "Através de post no X, Trump pede intervenção internacional sobre a eleição no Brasil",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-11-27",
@@ -665,7 +665,7 @@
   "afirmacao": "Moradores de Fortaleza coletam comida do lixo após a reeleição de Lula em 2026",
   "quem_disse": "Várias fontes",
   "data_afirmacao": "2026-11-05",
-  "checador": "Checamos AFP",
+  "checador": "AFP Checamos",
   "selo": "Falso",
   "titulo": "É de 2021 vídeo de pessoas pegando comida em caminhão de lixo, não após a reeleição de Lula",
   "data_checagem": "2026-11-09",
@@ -1238,11 +1238,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -4135,7 +4135,7 @@
   "data_afirmacao": "2026-10-02",
   "checador": "AFP Checamos",
   "selo": "Enganoso",
-  "titulo": "Lula se corrigiu sobre empréstimo concedido a apostador: valor foi de R$ 24 mil, não R$ 24 milhões",
+  "titulo": "Lula se corrigiu sobre empréstimo concedido a apostador: valor foi ...",
   "data_checagem": "2026-10-02",
   "url": "https://checamos.afp.com/doc.afp.com.D24F89E"
  },
@@ -4147,7 +4147,7 @@
   "data_afirmacao": "2026-09-29",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Fala de Lula sobre exame de próstata é explorada por campanhas e para associar falsamente presidente a abuso infantil",
+  "titulo": "Fala de Lula sobre exame de próstata é explorada por campanhas ...",
   "data_checagem": "2026-10-02",
   "url": "https://checamos.afp.com/doc.afp.com.D24F2CQ"
  },
@@ -4159,7 +4159,7 @@
   "data_afirmacao": "2026-09-30",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Vídeo mostra Xuxa criticando Bolsonaro em 2022, não Lula após fala sobre toque",
+  "titulo": "Vídeo mostra Xuxa criticando Bolsonaro em 2022, não Lula após ...",
   "data_checagem": "2026-10-02",
   "url": "https://checamos.afp.com/doc.afp.com.D24D39E"
  },
@@ -4171,7 +4171,7 @@
   "data_afirmacao": "2026-09-24",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "É falsa a notícia de que Janja disse “nem Deus tira de Lula essa eleição”",
+  "titulo": "É falsa a notícia de que Janja disse “nem Deus tira de Lula essa ...",
   "data_checagem": "2026-10-02",
   "url": "https://checamos.afp.com/doc.afp.com.D2379ZQ"
  },
@@ -5527,7 +5527,7 @@
   "data_afirmacao": "2026-10-02",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Vídeo de Xuxa criticando declaração sobre menores é de 2022 e foi direcionado a Bolsonaro",
+  "titulo": "Vídeo de Xuxa criticando declaração sobre menores é de 2022 e foi ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/video-xuxa-critica-declaracao-menores-2022-bolsonaro/"
  },
