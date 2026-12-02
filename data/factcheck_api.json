@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria/",
+  "termo": "Lula",
+  "afirmacao": "URGENTE. Mudança do governo na aposentadoria causa revolta",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-01",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Governo Lula não alterou regras das aposentadorias",
+  "data_checagem": "2026-12-01",
+  "url": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/congresso-corte-orcamento-universidades/",
+  "termo": "Lula",
+  "afirmacao": "Congresso aprova corte de R$ 488 milhões para as universidades federais em 2027",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-01",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Congresso não cortou R$ 488 milhões das universidades federais ...",
+  "data_checagem": "2026-12-01",
+  "url": "https://www.aosfatos.org/noticias/congresso-corte-orcamento-universidades/"
+ },
+ {
   "id": "https://observador.pt/factchecks/fact-check-video-mostra-prisioneiros-a-festejar-vitoria-de-lula-da-silva-numa-cadeia/",
   "termo": "Lula",
   "afirmacao": "Presídios comemoram vitória de Lula.",
@@ -1238,7 +1262,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -1778,7 +1802,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -3806,7 +3830,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/falas-lula-nordestinos/",
   "termo": "Lula",
-  "afirmacao": "Lula disse que: “basta colocar um grão de arroz na mesa do nordestino, ele vota em você”.",
+  "afirmacao": "Lula disse que: “com 10 reais eu compro um baiano” e que “basta colocar um grão de arroz na mesa do nordestino, ele vota em você”.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-07",
   "checador": "Aos Fatos",
@@ -6478,6 +6502,18 @@
   "titulo": "É falso que Lula tenha sancionado lei autorizando banheiro sem ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/falso-lula-sancionou-lei-autorizando-banheiro-sem-genero-definido/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/falso-lapide-mostra-tumulo-lula/",
+  "termo": "Lula",
+  "afirmacao": "Túmulo com o nome iniciado com 'L' e o sobrenome 'Inácio da Silva' seria de Lula e o presidente teria sido substituído por um sósia.",
+  "quem_disse": "Boatos em redes sociais.",
+  "data_afirmacao": "2026-12-02",
+  "checador": "Estadão",
+  "selo": "Falso",
+  "titulo": "Lápide registrada em vídeo que mostra o sobrenome 'Inácio da ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/falso-lapide-mostra-tumulo-lula/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/falso-golpe-urna-eletronica-paralisacao-eleicoes/",
