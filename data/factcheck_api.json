@@ -1802,7 +1802,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
+  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -4015,7 +4015,7 @@
   "data_afirmacao": "2026-10-04",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Lula não jogou bandeira do Brasil no chão após votar; símbolo foi entregue a fotógrafo",
+  "titulo": "Lula não jogou bandeira do Brasil no chão após votar; símbolo foi ...",
   "data_checagem": "2026-10-04",
   "url": "https://checamos.afp.com/doc.afp.com.D28A3T3"
  },
@@ -5671,7 +5671,7 @@
   "data_afirmacao": "2026-10-04",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Vídeo de Lula no Paraguai é usado fora de contexto para sugerir constrangimento na ONU",
+  "titulo": "Vídeo de Lula no Paraguai é usado fora de contexto para sugerir ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/video-lula-paraguai-usado-fora-contexto-sugerir-constrangimento-onu/"
  },
@@ -5950,6 +5950,18 @@
   "titulo": "Postagens editam fala de Lula sobre 'falcatrua' nas eleições",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/post-omite-lula-falava-suposta-interferencia-americana-falcatrua-eleicoes/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
+  "termo": "Lula",
+  "afirmacao": "O presidente Lula tampou poços artesianos feitos por Bolsonaro para prefeitos lucrarem com caminhões-pipa e agora as facções criminosas querem gerir esse negócio.",
+  "quem_disse": "Boatos em redes sociais",
+  "data_afirmacao": "2026-12-03",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Post alega falsamente que governo Lula fecha poços artesianos ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/post-engana-sobre-saude-de-lula-para-gerar-cliques-em-link-de-compras-online/",
@@ -6511,7 +6523,7 @@
   "data_afirmacao": "2026-12-02",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Lápide registrada em vídeo que mostra o sobrenome 'Inácio da ...",
+  "titulo": "Lápide registrada em vídeo que mostra o sobrenome ‘Inácio da Silva’ é de uma mulher, não de Lula",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/falso-lapide-mostra-tumulo-lula/"
  },
@@ -8470,6 +8482,18 @@
   "titulo": "Vídeo mostra carreata de Jair Bolsonaro em 2024, não de Flávio em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/08/31/desinformacao-video-jair-bolsonaro-2024-flavio-eleicoes-maceio-falso.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula sugere troca de carne por insetos e vegetais em novo plano climático",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Distorcido",
+  "titulo": "Lula não sugere trocar carne por insetos; Plano Clima incentiva ampliar as fontes de proteína",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.ghtm"
  },
  {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.ghtm",
