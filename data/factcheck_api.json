@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula sugere troca de carne por insetos e vegetais em novo plano climático",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Plano Clima quer ampliar fontes de proteína, e não trocar carne por insetos",
+  "data_checagem": "2026-12-03",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.amp.htm"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/plano-do-governo-lula-nao-recomendou-a-substituicao-de-carne-vermelha-por-insetos/",
   "termo": "Lula",
   "afirmacao": "Plano Clima 2024-2035 de Lula sugere insetos como alternativa à carne para brasileiros",
@@ -7,7 +19,7 @@
   "data_afirmacao": "2026-12-03",
   "checador": "Aos Fatos",
   "selo": "não_é_bem_assim",
-  "titulo": "Plano do governo Lula não recomendou a substituição de carne ...",
+  "titulo": "Plano do governo Lula não recomendou a substituição de carne vermelha por insetos",
   "data_checagem": "2026-12-03",
   "url": "https://www.aosfatos.org/noticias/plano-do-governo-lula-nao-recomendou-a-substituicao-de-carne-vermelha-por-insetos/"
  },
@@ -19,7 +31,7 @@
   "data_afirmacao": "2026-12-03",
   "checador": "Aos Fatos",
   "selo": "não_é_bem_assim",
-  "titulo": "Lula acionou Justiça para receber dinheiro de outro apartamento, e ...",
+  "titulo": "Lula acionou Justiça para receber dinheiro de outro apartamento, e não do tríplex da Lava Jato",
   "data_checagem": "2026-12-03",
   "url": "https://www.aosfatos.org/noticias/lula-acionou-justica-para-receber-dinheiro-de-outro-apartamento-e-nao-do-triplex-da-lava-jato/"
  },
@@ -1286,7 +1298,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -1826,7 +1838,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
+  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -5904,6 +5916,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/publicacao-manipulou-entrevista-flavio-bolsonaro-cortar-programas-sociais/"
  },
  {
+  "id": "https://www.estadao.com.br/estadao-verifica/pt-apresentou-projeto-para-taxar-meis-em-15-enganoso/",
+  "termo": "Lula",
+  "afirmacao": "PT apresentou projeto para taxar MEIs em 15%",
+  "quem_disse": "Boato nas redes sociais",
+  "data_afirmacao": "2026-11-26",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Post enganoso diz que PT apresentou projeto para taxar MEIs em ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/pt-apresentou-projeto-para-taxar-meis-em-15-enganoso/"
+ },
+ {
   "id": "https://www.estadao.com.br/estadao-verifica/provas-fraude-eleicao-software-aumentou-votos-de-lula-com-queda-abstencao-falso/",
   "termo": "Lula",
   "afirmacao": "Há provas de fraude na eleição: software aumentou votos de Lula com queda na abstenção",
@@ -5983,7 +6007,7 @@
   "data_afirmacao": "2026-12-03",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Post alega falsamente que governo Lula fecha poços artesianos ...",
+  "titulo": "Post alega falsamente que governo Lula fecha poços artesianos construídos na gestão anterior",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/"
  },
@@ -6828,6 +6852,30 @@
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula sugere troca de carne por insetos e vegetais em novo plano climático",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Lula não sugere trocar carne por insetos; Plano Clima incentiva ampliar as fontes de proteína",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.htm?t={seek_to_second_number}",
+  "termo": "Lula",
+  "afirmacao": "Software foi instalado nas urnas eletrônicas para reduzir o número de abstenções e o de votos brancos e nulos a favor de Lula",
+  "quem_disse": "Felipe Cecílio",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "É falso que software manipulou votos e reduziu abstenção a favor de Lula",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.htm?t={seek_to_second_number}"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/09/falso-cidades-lula-mais-votos-habitantes-fraude.ghtm",
   "termo": "Lula",
   "afirmacao": "Lista mostra 10 cidades onde número de votos de Lula é maior do que o total de habitantes",
@@ -6994,6 +7042,18 @@
   "titulo": "É falso que Lula recebeu 165 mil votos de origem desconhecida no 2º turno",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/10/30/falso-lula-165-mil-votos-origem-desconhecida.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/10/29/video-de-flavio-bolsonaro-chorando-foi-gravado-antes-de-derrota-na-eleicao.ghtm",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Flávio Bolsonaro chorou após perder a eleição para Lula",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Vídeo de Flávio Bolsonaro chorando foi gravado antes de derrota na eleição",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/10/29/video-de-flavio-bolsonaro-chorando-foi-gravado-antes-de-derrota-na-eleicao.ghtm"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/10/29/lula-nao-encerrou-auxilio-reclusao-apos-2-turno-fala-e-do-pl-antifaccao.htm?t={seek_to_second_number}",
@@ -8518,6 +8578,18 @@
   "titulo": "Vídeo mostra carreata de Jair Bolsonaro em 2024, não de Flávio em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/08/31/desinformacao-video-jair-bolsonaro-2024-flavio-eleicoes-maceio-falso.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula sugere troca de carne por insetos e vegetais em novo plano climático",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Distorcido",
+  "titulo": "Plano Clima quer ampliar fontes de proteína, e não trocar carne por insetos",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.ghtm"
  },
  {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.ghtm",
