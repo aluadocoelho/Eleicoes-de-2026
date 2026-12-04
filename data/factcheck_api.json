@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/plano-do-governo-lula-nao-recomendou-a-substituicao-de-carne-vermelha-por-insetos/",
+  "termo": "Lula",
+  "afirmacao": "Plano Clima 2024-2035 de Lula sugere insetos como alternativa à carne para brasileiros",
+  "quem_disse": "Post viral",
+  "data_afirmacao": "2026-12-03",
+  "checador": "Aos Fatos",
+  "selo": "não_é_bem_assim",
+  "titulo": "Plano do governo Lula não recomendou a substituição de carne ...",
+  "data_checagem": "2026-12-03",
+  "url": "https://www.aosfatos.org/noticias/plano-do-governo-lula-nao-recomendou-a-substituicao-de-carne-vermelha-por-insetos/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/lula-acionou-justica-para-receber-dinheiro-de-outro-apartamento-e-nao-do-triplex-da-lava-jato/",
+  "termo": "Lula",
+  "afirmacao": "Lula consegue na Justiça decisão para receber R$ 1,5 milhão da venda do tríplex do Guarujá, que dizia não ser dele",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-03",
+  "checador": "Aos Fatos",
+  "selo": "não_é_bem_assim",
+  "titulo": "Lula acionou Justiça para receber dinheiro de outro apartamento, e ...",
+  "data_checagem": "2026-12-03",
+  "url": "https://www.aosfatos.org/noticias/lula-acionou-justica-para-receber-dinheiro-de-outro-apartamento-e-nao-do-triplex-da-lava-jato/"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria/",
   "termo": "Lula",
   "afirmacao": "URGENTE. Mudança do governo na aposentadoria causa revolta",
@@ -1802,7 +1826,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -6127,7 +6151,7 @@
   "data_afirmacao": "2026-10-05",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Lula não jogou bandeira do Brasil no chão após votar, mas sim a entregou a fotógrafo",
+  "titulo": "Lula não jogou bandeira do Brasil no chão após votar, mas sim a ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/lula-nao-jogou-bandeira-do-brasil-no-chao-apos-votar-mas-sim-a-entregou-a-fotografo/"
  },
@@ -6526,6 +6550,18 @@
   "titulo": "Lápide registrada em vídeo que mostra o sobrenome ‘Inácio da Silva’ é de uma mulher, não de Lula",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/falso-lapide-mostra-tumulo-lula/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/",
+  "termo": "Lula",
+  "afirmacao": "Plano Clima do governo federal sugere que pessoas troquem carve vermelha por insetos",
+  "quem_disse": "Boato de redes sociais",
+  "data_afirmacao": "2026-12-03",
+  "checador": "Estadão",
+  "selo": "Falso",
+  "titulo": "Governo Lula não recomenda nem prevê substituição do consumo ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/falso-golpe-urna-eletronica-paralisacao-eleicoes/",
