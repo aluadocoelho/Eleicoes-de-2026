@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/jornal-nacional-governo-lula-insetos/",
+  "termo": "Lula",
+  "afirmacao": "Jornal Nacional noticia que plano de governo de Lula inclui a substituição de carne por insetos",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-04",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Posts adulteram áudio do JN para incluir falso plano de substituir ...",
+  "data_checagem": "2026-12-04",
+  "url": "https://www.aosfatos.org/noticias/jornal-nacional-governo-lula-insetos/"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Banco Central pretende lançar nota de R$ 100 com rosto de Lula estampado",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Casa da Moeda não pretende lançar nota de R$ 100 com rosto de ...",
+  "data_checagem": "2026-12-04",
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.amp.htm"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.amp.htm",
   "termo": "Lula",
   "afirmacao": "Governo Lula sugere troca de carne por insetos e vegetais em novo plano climático",
@@ -1298,11 +1322,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -6166,6 +6190,18 @@
   "titulo": "Lula não se referia a tornados em Santa Catarina quando falou que ‘o vento está levando o ódio’",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/lula-nao-se-referia-a-tornados-ao-dizer-que-vento-esta-levando-o-odio-em-santa-catarina/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/",
+  "termo": "Lula",
+  "afirmacao": "Lula receberá R$ 1,5 mihão pela venda do triplex que disse não ser dele",
+  "quem_disse": "Redes Sociais",
+  "data_afirmacao": "2026-12-04",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Lula não receberá dinheiro de construtora por ser dono de triplex ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/lula-nao-jogou-bandeira-do-brasil-no-chao-apos-votar-mas-sim-a-entregou-a-fotografo/",
