@@ -7,7 +7,7 @@
   "data_afirmacao": "2026-12-04",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "Posts adulteram áudio do JN para incluir falso plano de substituir ...",
+  "titulo": "Posts adulteram áudio do JN para incluir falso plano de substituir carne por insetos",
   "data_checagem": "2026-12-04",
   "url": "https://www.aosfatos.org/noticias/jornal-nacional-governo-lula-insetos/"
  },
@@ -1322,11 +1322,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -1729,7 +1729,7 @@
  },
  {
   "id": "https://www.aosfatos.org/noticias/votos-registrados-apos-as-17h-nao-mudam-resultado-das-eleicoes/",
-  "termo": "Lula",
+  "termo": "Flávio Bolsonaro",
   "afirmacao": "Prorrogação da votação no segundo turno ajudou a eleger Lula.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-27",
@@ -3890,7 +3890,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/falas-lula-nordestinos/",
   "termo": "Lula",
-  "afirmacao": "Lula disse que: “com 10 reais eu compro um baiano” e que “basta colocar um grão de arroz na mesa do nordestino, ele vota em você”.",
+  "afirmacao": "Lula disse que: “basta colocar um grão de arroz na mesa do nordestino, ele vota em você”.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-07",
   "checador": "Aos Fatos",
@@ -6199,7 +6199,7 @@
   "data_afirmacao": "2026-12-04",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Lula não receberá dinheiro de construtora por ser dono de triplex ...",
+  "titulo": "Lula não receberá dinheiro de construtora por ser dono de triplex; reembolso é por outro imóvel",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/"
  },
@@ -6886,6 +6886,18 @@
   "titulo": "Postagem engana ao listar políticas públicas adotadas no governo ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Banco Central pretende lançar nota de R$ 100 com rosto de Lula estampado",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Casa da Moeda não pretende lançar nota de R$ 100 com rosto de Lula",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.ghtm",
@@ -8614,6 +8626,18 @@
   "titulo": "Vídeo mostra carreata de Jair Bolsonaro em 2024, não de Flávio em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/08/31/desinformacao-video-jair-bolsonaro-2024-flavio-eleicoes-maceio-falso.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Banco Central pretende lançar nota de R$ 100 com rosto de Lula estampado",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Casa da Moeda não pretende lançar nota de R$ 100 com rosto de Lula",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm"
  },
  {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.ghtm",
