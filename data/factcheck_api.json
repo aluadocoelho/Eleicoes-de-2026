@@ -1322,7 +1322,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -6922,6 +6922,18 @@
   "titulo": "É falso que software manipulou votos e reduziu abstenção a favor de Lula",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.htm?t={seek_to_second_number}"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Software foi instalado nas urnas eletrônicas para reduzir o número de abstenções e o de votos brancos e nulos a favor de Lula",
+  "quem_disse": "Felipe Cecílio",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "É falso que software manipulou votos e reduziu abstenção a favor de Lula",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.ghtm",
