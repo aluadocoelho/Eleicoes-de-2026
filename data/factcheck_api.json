@@ -1,5 +1,41 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Flávio Bolsonaro voltou ao Brasil",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-07",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Vídeo de Flávio no Brasil foi gravado no dia do debate da Globo ...",
+  "data_checagem": "2026-12-07",
+  "url": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/lula-preso-eua-janeiro-2027/",
+  "termo": "Lula",
+  "afirmacao": "Lula pode ser preso por Trump em janeiro de 2027 após quebra de sigilo",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-07",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "É falso que Lula pode ser preso pelos EUA em janeiro de 2027",
+  "data_checagem": "2026-12-07",
+  "url": "https://www.aosfatos.org/noticias/lula-preso-eua-janeiro-2027/"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.D9R94KE",
+  "termo": "Lula",
+  "afirmacao": "Governo recomendou a substituição de carne bovina por insetos",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-01",
+  "checador": "AFP Checamos",
+  "selo": "Enganoso",
+  "titulo": "Insetos para substituir carne? Plano Clima lançado pelo governo ...",
+  "data_checagem": "2026-12-07",
+  "url": "https://checamos.afp.com/doc.afp.com.D9R94KE"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/jornal-nacional-governo-lula-insetos/",
   "termo": "Lula",
   "afirmacao": "Jornal Nacional noticia que plano de governo de Lula inclui a substituição de carne por insetos",
@@ -1322,11 +1358,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -1862,7 +1898,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -6814,6 +6850,18 @@
   "titulo": "Daniela Lima não disse que Lula avalia desistir de candidatura ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/daniela-lima-disse-que-lula-avalia-desistir-de-candidatura/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Brasil exige auditoria internacional do resultado das eleições",
+  "quem_disse": "Boatos de redes sociais",
+  "data_afirmacao": "2026-12-07",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Post pede fiscalização internacional de eleições a entidades que já ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/boletins-urna-mostram-vitoria-flavio-bolsonaro-eleicoes-enganoso/",
