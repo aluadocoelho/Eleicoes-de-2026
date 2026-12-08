@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/video-protesto-pagamento-auxilio-estadual-federal/",
+  "termo": "Lula",
+  "afirmacao": "Governo corta mais de 50 mil em auxílios no Nordeste",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-08",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Vídeo mostra protesto por pagamento de auxílio estadual, não federal",
+  "data_checagem": "2026-12-08",
+  "url": "https://www.aosfatos.org/noticias/video-protesto-pagamento-auxilio-estadual-federal/"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá para pagar Lula mostra que ele foi dono do imóvel",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Distorcido",
+  "titulo": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá não ...",
+  "data_checagem": "2026-12-08",
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.amp.htm"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/",
   "termo": "Flávio Bolsonaro",
   "afirmacao": "Flávio Bolsonaro voltou ao Brasil",
@@ -7,7 +31,7 @@
   "data_afirmacao": "2026-12-07",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "Vídeo de Flávio no Brasil foi gravado no dia do debate da Globo ...",
+  "titulo": "Vídeo de Flávio no Brasil foi gravado no dia do debate da Globo, não recentemente",
   "data_checagem": "2026-12-07",
   "url": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/"
  },
