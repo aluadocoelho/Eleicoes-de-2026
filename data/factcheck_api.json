@@ -12,6 +12,18 @@
   "url": "https://www.aosfatos.org/noticias/video-protesto-pagamento-auxilio-estadual-federal/"
  },
  {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/falso-trump-pedido-investigacao-internacional-eleicao-brasil-lula.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Trump pede investigação internacional sobre eleições brasileiras",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Trump não pediu investigação internacional sobre eleições brasileiras",
+  "data_checagem": "2026-12-08",
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/falso-trump-pedido-investigacao-internacional-eleicao-brasil-lula.amp.htm"
+ },
+ {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.amp.htm",
   "termo": "Lula",
   "afirmacao": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá para pagar Lula mostra que ele foi dono do imóvel",
@@ -1922,7 +1934,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
+  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
