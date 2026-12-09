@@ -1,5 +1,53 @@
 [
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-inss-pente-fino-aposentadorias-lula.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "INSS fez pente-fino após reeleição de Lula e obrigou aposentados a devolver dinheiro de aposentadorias",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "INSS não fez pente-fino após reeleição de Lula; vídeo é de 2016",
+  "data_checagem": "2026-12-09",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-inss-pente-fino-aposentadorias-lula.amp.htm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula vai confiscar dinheiro da população a partir do split payment",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Split payment: Governo Lula não criará imposto nem confiscará ...",
+  "data_checagem": "2026-12-09",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.amp.htm"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.D9ZV3T3",
+  "termo": "Lula",
+  "afirmacao": "Lula vai receber dinheiro do triplex que não era dele",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-04",
+  "checador": "AFP Checamos",
+  "selo": "Enganoso",
+  "titulo": "Lula receberá R$ 1,5 milhão de indenização por imóvel diferente do ...",
+  "data_checagem": "2026-12-09",
+  "url": "https://checamos.afp.com/doc.afp.com.D9ZV3T3"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.D9YF3NQ",
+  "termo": "Lula",
+  "afirmacao": "Milei ri e zomba de Lula na reunião do Mercosul",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-06",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Imagem de Milei rindo do discurso de Lula na cúpula do Mercosul ...",
+  "data_checagem": "2026-12-09",
+  "url": "https://checamos.afp.com/doc.afp.com.D9YF3NQ"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/video-protesto-pagamento-auxilio-estadual-federal/",
   "termo": "Lula",
   "afirmacao": "Governo corta mais de 50 mil em auxílios no Nordeste",
@@ -31,7 +79,7 @@
   "data_afirmacao": null,
   "checador": "UOL Notícias",
   "selo": "Distorcido",
-  "titulo": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá não ...",
+  "titulo": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá não prova que Lula seja dono do imóvel",
   "data_checagem": "2026-12-08",
   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.amp.htm"
  },
@@ -1394,11 +1442,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -6756,6 +6804,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/falso-arcebispo-aparecida-pediu-voto-lula-homilia/"
  },
  {
+  "id": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra/",
+  "termo": "Lula",
+  "afirmacao": "Lula vai realizar um confisco por meio do Split Payment tirando de circulação 20,95% de cada compra.",
+  "quem_disse": "Boatos em redes sociais",
+  "data_afirmacao": "2026-12-09",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Split payment não vai 'confiscar' 20,95% automaticamente de cada ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra/"
+ },
+ {
   "id": "https://www.estadao.com.br/estadao-verifica/enganoso-diretores-pf-afastados-provas-concretas-protegiam-lulinha/",
   "termo": "Lula",
   "afirmacao": "Diretor-geral e diretor de inteligência da PF foram afastados por haver provas concretas de que eles estavam trabalhando a favor de Lula para proteger Lulinha.",
@@ -6970,6 +7030,18 @@
   "titulo": "Postagem engana ao listar políticas públicas adotadas no governo ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá para pagar Lula mostra que ele foi dono do imóvel",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Bloqueio de R$ 1,5 milhão não prova que Lula era dono de tríplex",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm",
@@ -8734,6 +8806,18 @@
   "titulo": "Vídeo mostra carreata de Jair Bolsonaro em 2024, não de Flávio em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/08/31/desinformacao-video-jair-bolsonaro-2024-flavio-eleicoes-maceio-falso.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá para pagar Lula mostra que ele foi dono do imóvel",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Distorcido",
+  "titulo": "Bloqueio de R$ 1,5 milhão não prova que Lula era dono de tríplex",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm"
  },
  {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm",
