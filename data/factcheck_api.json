@@ -24,6 +24,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.amp.htm"
  },
  {
+  "id": "https://www.aosfatos.org/noticias/lula-quebrou-brasil-programas-sociais/",
+  "termo": "Lula",
+  "afirmacao": "Vídeo vazado mostra Lula assumindo que governo quebrou e propõe retirar programas sociais",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-09",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Lula não disse que quebrou o Brasil nem que cortará programas ...",
+  "data_checagem": "2026-12-09",
+  "url": "https://www.aosfatos.org/noticias/lula-quebrou-brasil-programas-sociais/"
+ },
+ {
   "id": "https://checamos.afp.com/doc.afp.com.D9ZV3T3",
   "termo": "Lula",
   "afirmacao": "Lula vai receber dinheiro do triplex que não era dele",
@@ -43,7 +55,7 @@
   "data_afirmacao": "2026-12-06",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Imagem de Milei rindo do discurso de Lula na cúpula do Mercosul ...",
+  "titulo": "Imagem de Milei rindo do discurso de Lula na cúpula do Mercosul foi gerada por inteligência artificial",
   "data_checagem": "2026-12-09",
   "url": "https://checamos.afp.com/doc.afp.com.D9YF3NQ"
  },
@@ -178,6 +190,18 @@
   "titulo": "Lula acionou Justiça para receber dinheiro de outro apartamento, e não do tríplex da Lava Jato",
   "data_checagem": "2026-12-03",
   "url": "https://www.aosfatos.org/noticias/lula-acionou-justica-para-receber-dinheiro-de-outro-apartamento-e-nao-do-triplex-da-lava-jato/"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula sugere troca de carne por insetos e vegetais em novo plano climático",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Lula não sugere trocar carne por insetos; Plano Clima incentiva ampliar as fontes de proteína",
+  "data_checagem": "2026-12-02",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/02/desinformacao-enganoso-lula-trocar-carne-insetos-plano-clima-proteina.amp.htm"
  },
  {
   "id": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria/",
@@ -1849,7 +1873,7 @@
  },
  {
   "id": "https://www.aosfatos.org/noticias/votos-registrados-apos-as-17h-nao-mudam-resultado-das-eleicoes/",
-  "termo": "Lula",
+  "termo": "Flávio Bolsonaro",
   "afirmacao": "Prorrogação da votação no segundo turno ajudou a eleger Lula.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-27",
@@ -1982,7 +2006,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -6811,7 +6835,7 @@
   "data_afirmacao": "2026-12-09",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Split payment não vai 'confiscar' 20,95% automaticamente de cada ...",
+  "titulo": "Split payment não vai ‘confiscar’ 20,95% automaticamente de cada compra",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra/"
  },
@@ -8806,6 +8830,30 @@
   "titulo": "Vídeo mostra carreata de Jair Bolsonaro em 2024, não de Flávio em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/08/31/desinformacao-video-jair-bolsonaro-2024-flavio-eleicoes-maceio-falso.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/09/falso-inss-pente-fino-aposentadorias-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "INSS fez pente-fino após reeleição de Lula e obrigou aposentados a devolver dinheiro de aposentadorias",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "INSS não revisou aposentadorias após reeleição de Lula; vídeo é de 2016",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/09/falso-inss-pente-fino-aposentadorias-lula.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula vai confiscar dinheiro da população a partir do split payment",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Governo Lula não criará imposto nem confiscará dinheiro com split payment",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.ghtm"
  },
  {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm",
