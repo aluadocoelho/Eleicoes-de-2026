@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/lula-salario-minimo-2027/",
+  "termo": "Lula",
+  "afirmacao": "Lula avisa que aumentará salário mínimo para R$ 2500",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-11",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "É falso que Lula anunciou salário mínimo de R$ 2.500 para 2027",
+  "data_checagem": "2026-12-11",
+  "url": "https://www.aosfatos.org/noticias/lula-salario-minimo-2027/"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/10/falso-lula-corte-piso-salarial-enfermagem.amp.htm",
   "termo": "Lula",
   "afirmacao": "Governo Lula cortou 30% dos repasses do piso salarial da enfermagem",
@@ -1538,11 +1550,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -2078,7 +2090,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
