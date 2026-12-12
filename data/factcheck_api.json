@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/11/enganoso-lula-admite-quebrou-brasil-corte-programas-sociais.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Lula confessa que quebrou o país e que vai cortar programas sociais",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Lula não disse que 'quebrou o país' e vai cortar programas sociais",
+  "data_checagem": "2026-12-11",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/11/enganoso-lula-admite-quebrou-brasil-corte-programas-sociais.amp.htm"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/lula-salario-minimo-2027/",
   "termo": "Lula",
   "afirmacao": "Lula avisa que aumentará salário mínimo para R$ 2500",
@@ -1550,7 +1562,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -3835,7 +3847,7 @@
   "data_afirmacao": "2026-10-07",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Lula não disse que \"mulher é que nem milho\"; publicação que simula notícia do g1 é falsa",
+  "titulo": "Lula não disse que \"mulher é que nem milho\"; publicação que ...",
   "data_checagem": "2026-10-13",
   "url": "https://checamos.afp.com/doc.afp.com.D372263"
  },
@@ -6607,7 +6619,7 @@
   "data_afirmacao": "2026-10-13",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Imagem de trabalhadora limpando pichação em metrô na Paulista foi criada com inteligência artificial",
+  "titulo": "Imagem de trabalhadora limpando pichação em metrô na Paulista ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/imagem-trabalhadora-limpando-pichacoes-falso-inteligencia-artificial/"
  },
@@ -6703,7 +6715,7 @@
   "data_afirmacao": "2026-10-13",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Foto de ato de Lula na Paulista não foi editada a partir de imagem de manifestação bolsonarista",
+  "titulo": "Foto de ato de Lula na Paulista não foi editada a partir de imagem ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/foto-ato-lula-avenida-paulista-editada-com-ia-falso/"
  },
