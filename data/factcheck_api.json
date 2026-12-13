@@ -24,6 +24,18 @@
   "url": "https://www.aosfatos.org/noticias/lula-salario-minimo-2027/"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Lula diz que mulheres e negros são incompetentes para ocupar cargos no governo",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Lula não chamou mulheres e negros de \"incompetentes\" para ...",
+  "data_checagem": "2026-12-10",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.amp.htm"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/10/falso-lula-corte-piso-salarial-enfermagem.amp.htm",
   "termo": "Lula",
   "afirmacao": "Governo Lula cortou 30% dos repasses do piso salarial da enfermagem",
@@ -1562,11 +1574,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -2102,7 +2114,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
+  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -6058,6 +6070,18 @@
   "titulo": "lula belo horizinte passeata 2022",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/video-de-2022-de-lula-em-belo-horizonte-circula-como-se-fosse-atual/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto/",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Após 16 dias internado, Bolsonaro deixa hospital",
+  "quem_disse": "Boato de redes sociais",
+  "data_afirmacao": "2026-12-08",
+  "checador": "Estadão",
+  "selo": "Fora de contexto",
+  "titulo": "Vídeo de Bolsonaro deixando hospital em meio a gritos do público ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/video-antigo-de-padre-contra-o-pt-e-usado-fora-de-contexto-como-convocacao-para-eleicao-de-2026/",
