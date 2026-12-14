@@ -1586,7 +1586,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -3739,7 +3739,7 @@
   "data_afirmacao": "2026-10-13",
   "checador": "AFP Checamos",
   "selo": "Enganoso",
-  "titulo": "Adesivo de Flávio Bolsonaro foi adicionado digitalmente a foto de empregada doméstica fazendo o L",
+  "titulo": "Adesivo de Flávio Bolsonaro foi adicionado digitalmente a foto de ...",
   "data_checagem": "2026-10-15",
   "url": "https://checamos.afp.com/doc.afp.com.D3F29CQ"
  },
@@ -6211,7 +6211,7 @@
   "data_afirmacao": "2026-10-15",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Entrevista de Flávio é manipulada para incluir falsa promessa de corte de programas sociais",
+  "titulo": "Entrevista de Flávio é manipulada para incluir falsa promessa de ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/publicacao-manipulou-entrevista-flavio-bolsonaro-cortar-programas-sociais/"
  },
