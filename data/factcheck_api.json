@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/trump-lula-resort-g20/",
+  "termo": "Lula",
+  "afirmacao": "Trump excluiu Lula de resort em reunião do G20",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-14",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "É falso que Trump excluiu Lula de resort em reunião do G20",
+  "data_checagem": "2026-12-14",
+  "url": "https://www.aosfatos.org/noticias/trump-lula-resort-g20/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/trump-brasil-presentao-ano-novo/",
+  "termo": "Lula",
+  "afirmacao": "Durante um pronunciamento oficial, Trump afirmou que a maioria dos cidadãos do Brasil receberá um \"grande presente\" logo após as festas de Réveillon, sem detalhar do que se trata a medida.",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-14",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Trump não disse que Brasil vai receber 'presentão' após Ano Novo",
+  "data_checagem": "2026-12-14",
+  "url": "https://www.aosfatos.org/noticias/trump-brasil-presentao-ano-novo/"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/11/enganoso-lula-admite-quebrou-brasil-corte-programas-sociais.amp.htm",
   "termo": "Lula",
   "afirmacao": "Lula confessa que quebrou o país e que vai cortar programas sociais",
@@ -1586,12 +1610,12 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "A eleição regulamentar até às 17h00 foi vencida por Flávio Bolsonaro",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
+  "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude eleitoral",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
  },
@@ -2126,7 +2150,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
+  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -6396,6 +6420,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/moraes-quem-tirou-lula-da-cadeia-vai-contar-votos-no-tse-em-sala-escura-enganoso/"
  },
  {
+  "id": "https://www.estadao.com.br/estadao-verifica/moacir-se-passa-por-lula-foto-recente-mostra-pessoa-usando-mascara-falso/",
+  "termo": "Lula",
+  "afirmacao": "Lula e Moacir Bortolozo são a mesma pessoa, e foto das pálpebras de Lula mostra alguém usando uma máscara para se passar por ele",
+  "quem_disse": "Boato nas redes sociais",
+  "data_afirmacao": "2026-12-14",
+  "checador": "Estadão",
+  "selo": "Falso",
+  "titulo": "Foto dos olhos de Lula é manipulada para fazer parecer que ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/moacir-se-passa-por-lula-foto-recente-mostra-pessoa-usando-mascara-falso/"
+ },
+ {
   "id": "https://www.estadao.com.br/estadao-verifica/menino-segurando-arma-comemoracao-primeiro-turno-eleicoes-parnamirim/",
   "termo": "Flávio Bolsonaro",
   "afirmacao": "Criança foi filmada segurando arma em ato de comemoração pelo 1º turno das eleições",
@@ -6406,6 +6442,18 @@
   "titulo": "É verdadeiro o vídeo de menino segurando arma em comemoração ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/menino-segurando-arma-comemoracao-primeiro-turno-eleicoes-parnamirim/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/manifestacao-paulista-contra-tarcisio-enganoso/",
+  "termo": "Lula",
+  "afirmacao": "Vídeo que mostra uma multidão na Avenida Paulista, em São Paulo, protestando contra o governador Tarcísio de Freitas e o prefeito Ricardo Nunes",
+  "quem_disse": "Boatos de redes sociais",
+  "data_afirmacao": "2026-12-14",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Vídeo que mostra Paulista lotada não é de manifestação contra ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/manifestacao-paulista-contra-tarcisio-enganoso/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/lula-volta-a-prometer-picanha-fora-de-contexto/",
@@ -6970,6 +7018,18 @@
   "titulo": "É falso que arcebispo emérito de Aparecida tenha pedido voto em ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/falso-arcebispo-aparecida-pediu-voto-lula-homilia/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/enganoso-video-prova-transferencia-votos-nulos-brancos-lula/",
+  "termo": "Lula",
+  "afirmacao": "vídeo mostraria o momento em que votos brancos e nulos foram transferidos para Luís Inácio Lula da Silva.",
+  "quem_disse": "Boatos em redes sociais",
+  "data_afirmacao": "2026-12-14",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Para deslegitimar eleições, empresário espalha vídeo enganoso de ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/enganoso-video-prova-transferencia-votos-nulos-brancos-lula/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra/",
