@@ -1,5 +1,53 @@
 [
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/15/video-falso-desinformacao-lula-convidado-hospedar-hotel-trump-g20.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Trump autorizou todos os líderes do G20 se hospedar no seu resort só Inácio não teve liberação. Presidente dos EUA ainda não reconheceu Inácio vencedor",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Lula foi convidado e escolheu não se hospedar no hotel de Trump ...",
+  "data_checagem": "2026-12-15",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/15/video-falso-desinformacao-lula-convidado-hospedar-hotel-trump-g20.amp.htm"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/homem-foto-dinheiro-cueca-ministro-lula/",
+  "termo": "Lula",
+  "afirmacao": "Esse é o nosso novo ministro, que está cuidando do ajuste fiscal. Não dá nem pra inventar.",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-15",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Homem em foto com dinheiro na cueca não é ministro indicado por ...",
+  "data_checagem": "2026-12-15",
+  "url": "https://www.aosfatos.org/noticias/homem-foto-dinheiro-cueca-ministro-lula/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/foto-milei-lula-mercosul-ia/",
+  "termo": "Lula",
+  "afirmacao": "Na cúpula de chefes de Estado do Mercosul, Lula ficou muito nervoso e bateu na mesa como uma criança mimada. Quer impedir que Argentina e Uruguai sejam livres para firmarem acordos comerciais fora do Mercosul. Milei riu.",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-15",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Foto em que Milei ri de Lula em cúpula do Mercosul é obra de IA",
+  "data_checagem": "2026-12-15",
+  "url": "https://www.aosfatos.org/noticias/foto-milei-lula-mercosul-ia/"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.E2KM6WE",
+  "termo": "Lula",
+  "afirmacao": "Lula aparece com cinco dedos na mão esquerda em live com Janones",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-12",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Publicações usam vídeo espelhado para simular cinco dedos na ...",
+  "data_checagem": "2026-12-15",
+  "url": "https://checamos.afp.com/doc.afp.com.E2KM6WE"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/trump-lula-resort-g20/",
   "termo": "Lula",
   "afirmacao": "Trump excluiu Lula de resort em reunião do G20",
@@ -2150,7 +2198,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -3679,7 +3727,7 @@
   "data_afirmacao": "2026-10-07",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Vídeo em que Flávio Bolsonaro fala em cortar aposentadorias e outros benefícios foi gerado por IA",
+  "titulo": "Vídeo em que Flávio Bolsonaro fala em cortar aposentadorias e ...",
   "data_checagem": "2026-10-16",
   "url": "https://checamos.afp.com/doc.afp.com.D3HE2WE"
  },
@@ -6024,6 +6072,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/video-lula-paraguai-usado-fora-contexto-sugerir-constrangimento-onu/"
  },
  {
+  "id": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016/",
+  "termo": "Lula",
+  "afirmacao": "Filmagem exibe Lula dizendo que PT \"quebrou o país\" e defendendo o corte de benefícios sociais",
+  "quem_disse": "Redes Sociais",
+  "data_afirmacao": "2026-12-15",
+  "checador": "Estadão",
+  "selo": "Falso",
+  "titulo": "Vídeo em que Lula diz que Estados estão 'quebrados' é de 2016",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016/"
+ },
+ {
   "id": "https://www.estadao.com.br/estadao-verifica/video-flavio-bolsonaro-chorando-fora-de-contexto/",
   "termo": "Flávio Bolsonaro",
   "afirmacao": "Foto de Flávio chorando após a reeleição de Lula",
@@ -6756,6 +6816,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/governo-lula-recua-escala-6x1-manter-varios-setores-falso/"
  },
  {
+  "id": "https://www.estadao.com.br/estadao-verifica/governo-lula-aumentar-idade-aposentadoria-67-anos-enganoso/",
+  "termo": "Lula",
+  "afirmacao": "Futuro ministro da Fazenda defende aumentar idade da aposentadoria para 67 anos e governo Lula já debate alteração",
+  "quem_disse": "Boatos de redes sociais",
+  "data_afirmacao": "2026-12-15",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Governo Lula não debate aumentar idade mínima da aposentadoria ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/governo-lula-aumentar-idade-aposentadoria-67-anos-enganoso/"
+ },
+ {
   "id": "https://www.estadao.com.br/estadao-verifica/foto-lula-milei-cupula-mercosul-gerada-ia/",
   "termo": "Lula",
   "afirmacao": "Milei faz Lula perder a cabeça",
@@ -6775,7 +6847,7 @@
   "data_afirmacao": "2026-10-16",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Post mostra imagem distante da concentração de ato pró-Lula na Paulista para alegar baixa adesão",
+  "titulo": "Post mostra imagem distante da concentração de ato pró-Lula na ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/foto-distante-pro-lula-paulista-enganoso/"
  },
