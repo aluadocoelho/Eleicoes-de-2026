@@ -43,7 +43,7 @@
   "data_afirmacao": "2026-12-12",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Publicações usam vídeo espelhado para simular cinco dedos na ...",
+  "titulo": "Publicações usam vídeo espelhado para simular cinco dedos na mão esquerda de Lula",
   "data_checagem": "2026-12-15",
   "url": "https://checamos.afp.com/doc.afp.com.E2KM6WE"
  },
@@ -6079,7 +6079,7 @@
   "data_afirmacao": "2026-12-15",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Vídeo em que Lula diz que Estados estão 'quebrados' é de 2016",
+  "titulo": "Vídeo em que Lula diz que Estados estão ‘quebrados’ é de 2016",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016/"
  },
@@ -6487,7 +6487,7 @@
   "data_afirmacao": "2026-12-14",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Foto dos olhos de Lula é manipulada para fazer parecer que ...",
+  "titulo": "Foto dos olhos de Lula é manipulada para fazer parecer que presidente usa máscara",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/moacir-se-passa-por-lula-foto-recente-mostra-pessoa-usando-mascara-falso/"
  },
@@ -6823,7 +6823,7 @@
   "data_afirmacao": "2026-12-15",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Governo Lula não debate aumentar idade mínima da aposentadoria ...",
+  "titulo": "Governo Lula não debate aumentar idade mínima da aposentadoria para 67 anos no próximo mandato",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/governo-lula-aumentar-idade-aposentadoria-67-anos-enganoso/"
  },
@@ -7099,7 +7099,7 @@
   "data_afirmacao": "2026-12-14",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Para deslegitimar eleições, empresário espalha vídeo enganoso de ...",
+  "titulo": "Para deslegitimar eleições, empresário espalha vídeo enganoso de transferência de votos para Lula",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/enganoso-video-prova-transferencia-votos-nulos-brancos-lula/"
  },
@@ -7404,6 +7404,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.ghtm"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/10/desinformacao-enganoso-lula-nomeou-filho-lulinha-fiscalizar-governo.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Lula disse que nomeou filho Lulinha para fiscalizar governo",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Lula não nomeou o filho Lulinha para fiscalizar governo; entenda fala",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/10/desinformacao-enganoso-lula-nomeou-filho-lulinha-fiscalizar-governo.ghtm"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/09/falso-cidades-lula-mais-votos-habitantes-fraude.ghtm",
   "termo": "Lula",
   "afirmacao": "Lista mostra 10 cidades onde número de votos de Lula é maior do que o total de habitantes",
@@ -7690,6 +7702,18 @@
   "titulo": "Presos comemoram gol do Santa Cruz em 2022, não reeleição de Lula em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/10/28/falso-video-presos-comemoram-vitoria-lula-prisao.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/10/28/falso-video-presos-comemoram-vitoria-lula-prisao.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Vídeo mostra presos comemorando reeleição de Lula",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Presos comemoram gol do Santa Cruz em 2022, não reeleição de Lula em 2026",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/10/28/falso-video-presos-comemoram-vitoria-lula-prisao.ghtm"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/10/28/falso-lula-2-milhoes-votos-bahia-extensao-horario-votacao.htm",
