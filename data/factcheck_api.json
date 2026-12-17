@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/lula-cinco-dedos-mao-esquerda/",
+  "termo": "Lula",
+  "afirmacao": "Vídeo mostra Lula com cinco dedos na mão esquerda",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-16",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "É falso que Lula aparece em vídeo com cinco dedos na mão esquerda",
+  "data_checagem": "2026-12-16",
+  "url": "https://www.aosfatos.org/noticias/lula-cinco-dedos-mao-esquerda/"
+ },
+ {
   "id": "https://checamos.afp.com/doc.afp.com.E2QG3ZQ",
   "termo": "Lula",
   "afirmacao": "Lula anuncia aulas de candomblé e umbanda nas escolas a partir de 2027 e punição criminal para os pais que recusarem",
@@ -1670,12 +1682,12 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "A eleição regulamentar até às 17h00 foi vencida por Flávio Bolsonaro",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
-  "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude eleitoral",
+  "selo": "não_é_bem_assim",
+  "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
  },
@@ -6979,7 +6991,7 @@
   "data_afirmacao": "2026-12-16",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Vídeo alega falsamente que Lula não foi convidado para resort de ...",
+  "titulo": "Vídeo alega falsamente que Lula não foi convidado para resort de Trump na cúpula do G-20",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/falso-trump-convidou-lula-resort-cupula-g20/"
  },
