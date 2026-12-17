@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Milei riu de Lula e o tirou do sério durante reunião do Mercosul",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Imagem de Milei rindo de Lula na cúpula do Mercosul é IA",
+  "data_checagem": "2026-12-17",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.amp.htm"
+ },
+ {
   "id": "https://checamos.afp.com/doc.afp.com.E2U42CQ",
   "termo": "Lula",
   "afirmacao": "Vídeo mostra manifestação contra Tarcísio e Nunes na Paulista",
@@ -1694,7 +1706,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -6274,6 +6286,18 @@
   "titulo": "Vídeo sobre urna eletrônica vandalizada omite a existência de equipamentos de contingência",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/urna-eletronica-tecla-2-colada/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/trump-nao-deu-indireta-a-lula-ao-dizer-que-havia-em-evento-do-g20-pessoas-que-nao-respeitava/",
+  "termo": "Lula",
+  "afirmacao": "Trump dá indireta sobre não respeitar Lula em discurso no G-20",
+  "quem_disse": "Instagram",
+  "data_afirmacao": "2026-12-17",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Lula não estava no jantar do G-20 em que Trump disse não ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/trump-nao-deu-indireta-a-lula-ao-dizer-que-havia-em-evento-do-g20-pessoas-que-nao-respeitava/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/suposta-negociacao-de-maduro-para-delatar-lula-e-boato-sem-confirmacao/",
