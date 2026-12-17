@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://checamos.afp.com/doc.afp.com.E2U42CQ",
+  "termo": "Lula",
+  "afirmacao": "Vídeo mostra manifestação contra Tarcísio e Nunes na Paulista",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-14",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Vídeo de manifestação pró-Lula na Paulista circula falsamente ...",
+  "data_checagem": "2026-12-17",
+  "url": "https://checamos.afp.com/doc.afp.com.E2U42CQ"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/lula-cinco-dedos-mao-esquerda/",
   "termo": "Lula",
   "afirmacao": "Vídeo mostra Lula com cinco dedos na mão esquerda",
@@ -19,7 +31,7 @@
   "data_afirmacao": "2026-11-16",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Lula não anunciou ensino de religiões de matriz africana nas ...",
+  "titulo": "Lula não anunciou ensino de religiões de matriz africana nas escolas em 2027",
   "data_checagem": "2026-12-16",
   "url": "https://checamos.afp.com/doc.afp.com.E2QG3ZQ"
  },
@@ -1682,11 +1694,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -2494,6 +2506,18 @@
   "titulo": "Foram gerados mais de 3 milhões de postos formais de trabalho com carteira assinada no país. — Verdadeiro | Fatos 2026",
   "data_checagem": "2026-10-24",
   "url": "https://almarketingdigital.com.br/lulavsflaviobolsonaro/checagem/saldo-empregos-caged/"
+ },
+ {
+  "id": "https://almarketingdigital.com.br/lulavsflaviobolsonaro/checagem/reforma-tributaria-iva/",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "A reforma tributária criou o maior imposto sobre consumo do planeta.",
+  "quem_disse": "Flávio Nantes Bolsonaro",
+  "data_afirmacao": "2026-10-23",
+  "checador": "AL Marketing Digital",
+  "selo": "Distorcido",
+  "titulo": "A reforma tributária criou o maior imposto sobre consumo do planeta. — Distorcido | Fatos 2026",
+  "data_checagem": "2026-10-24",
+  "url": "https://almarketingdigital.com.br/lulavsflaviobolsonaro/checagem/reforma-tributaria-iva/"
  },
  {
   "id": "https://almarketingdigital.com.br/lulavsflaviobolsonaro/checagem/rachadinhas-alerj-queiroz/",
@@ -7380,6 +7404,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.htm?t={seek_to_second_number}",
+  "termo": "Lula",
+  "afirmacao": "Lula diz que mulheres e negros são incompetentes para ocupar cargos no governo",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Lula não chamou mulheres e negros de \"incompetentes\" para cargos no governo",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.htm?t={seek_to_second_number}"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm",
   "termo": "Lula",
   "afirmacao": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá para pagar Lula mostra que ele foi dono do imóvel",
@@ -7450,6 +7486,18 @@
   "titulo": "É falso que software manipulou votos e reduziu abstenção a favor de Lula",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/23/falso-flavio-bolsonaro-fuga-brasil-vestido-mulher-capa-globo.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Flávio Bolsonaro fugiu do Brasil vestido de mulher",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "O Globo não noticiou que Flávio Bolsonaro fugiu do Brasil vestido de mulher",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/23/falso-flavio-bolsonaro-fuga-brasil-vestido-mulher-capa-globo.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.ghtm",
