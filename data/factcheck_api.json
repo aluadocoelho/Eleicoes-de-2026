@@ -2258,7 +2258,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
+  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -6307,7 +6307,7 @@
   "data_afirmacao": "2026-12-17",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Lula não estava no jantar do G-20 em que Trump disse não ...",
+  "titulo": "Lula não estava no jantar do G-20 em que Trump disse não respeitar alguns dos convidados",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/trump-nao-deu-indireta-a-lula-ao-dizer-que-havia-em-evento-do-g20-pessoas-que-nao-respeitava/"
  },
@@ -7524,6 +7524,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/23/falso-imagem-lula-dez-dedos-cop31-ia.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Foto mostra Lula com dez dedos durante a COP31 na Turquia",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Imagem de Lula na COP31 com dez dedos é falsa e foi criada por IA",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/23/falso-imagem-lula-dez-dedos-cop31-ia.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/23/falso-flavio-bolsonaro-fuga-brasil-vestido-mulher-capa-globo.ghtm?t=%7Bseek_to_second_number%7D",
   "termo": "Flávio Bolsonaro",
   "afirmacao": "Flávio Bolsonaro fugiu do Brasil vestido de mulher",
@@ -7570,6 +7582,18 @@
   "titulo": "Lista de cidades com mais votos para Lula do que habitantes é falsa",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/09/falso-cidades-lula-mais-votos-habitantes-fraude.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-falso-ia-videos-vitoria-lula-traficantes-criminosos.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Vídeos mostram traficantes comemorando a vitória de Lula",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Vereador usa imagens descontextualizadas para associar vitória de Lula a comemorações de traficantes",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-falso-ia-videos-vitoria-lula-traficantes-criminosos.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-falso-ia-videos-vitoria-lula-traficantes-criminosos.ghtm",
@@ -7680,6 +7704,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/11/04/desinformacao-falso-video-bastidores-fuga-de-flavio-militares-americanos.ghtm"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/03/falso-lula-flavio-bolsonaro-votacoes-iguais-brasilia.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Lula e Flávio Bolsonaro tiveram a mesma votação em todas as zonas eleitorais de Brasília (DF)",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Lula e Flávio não tiveram a mesma votação em todas as zonas de Brasília",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/03/falso-lula-flavio-bolsonaro-votacoes-iguais-brasilia.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/03/enganoso-governo-lula-bloqueio-farmacia-popular-gas-povo-2026.ghtm",
   "termo": "Lula",
   "afirmacao": "Governo Lula bloqueou Farmácia Popular e Auxílio Gás após as eleições",
@@ -7726,6 +7762,18 @@
   "titulo": "É falso que Lula recebeu 165 mil votos de origem desconhecida no 2º turno",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/10/30/falso-lula-165-mil-votos-origem-desconhecida.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/10/29/video-de-flavio-bolsonaro-chorando-foi-gravado-antes-de-derrota-na-eleicao.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Flávio Bolsonaro chorou após perder a eleição para Lula",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Vídeo de Flávio Bolsonaro chorando foi gravado antes de derrota na eleição",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/10/29/video-de-flavio-bolsonaro-chorando-foi-gravado-antes-de-derrota-na-eleicao.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/10/29/video-de-flavio-bolsonaro-chorando-foi-gravado-antes-de-derrota-na-eleicao.ghtm",
@@ -9274,6 +9322,30 @@
   "titulo": "Vídeo mostra carreata de Jair Bolsonaro em 2024, não de Flávio em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/08/31/desinformacao-video-jair-bolsonaro-2024-flavio-eleicoes-maceio-falso.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Venezuela ACUSA LULA de Golpe de Estado. O governo Que está aí não foi eleito. O Brasil não esperava essa resposta da Venezuela",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Fala de porta-voz venezuelano sobre golpe é de 2017, e não de 2026",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Milei riu de Lula e o tirou do sério durante reunião do Mercosul",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Imagem de Milei rindo de Lula na cúpula do Mercosul é IA",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.ghtm"
  },
  {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/11/enganoso-lula-admite-quebrou-brasil-corte-programas-sociais.ghtm",
