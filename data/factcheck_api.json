@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Venezuela ACUSA LULA de Golpe de Estado. O governo Que está aí não foi eleito. O Brasil não esperava essa resposta da Venezuela",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Fala de porta-voz da Venezuela sobre golpe de Estado é de 2017, e não de 2026",
+  "data_checagem": "2026-12-17",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.amp.htm"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.amp.htm",
   "termo": "Lula",
   "afirmacao": "Milei riu de Lula e o tirou do sério durante reunião do Mercosul",
@@ -10,6 +22,18 @@
   "titulo": "Imagem de Milei rindo de Lula na cúpula do Mercosul é IA",
   "data_checagem": "2026-12-17",
   "url": "https://www.bol.uol.com.br/noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.amp.htm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/17/enganoso-video-protesto-tarcisio-ricardo-nunes-paulista.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Vídeo mostra avenida Paulista lotada em manifestação contra Tarcísio e Nunes",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Vídeo mostra ato pró-Lula, e não protesto contra Tarcísio e Nunes",
+  "data_checagem": "2026-12-17",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/17/enganoso-video-protesto-tarcisio-ricardo-nunes-paulista.amp.htm"
  },
  {
   "id": "https://checamos.afp.com/doc.afp.com.E2VH8G3",
@@ -2258,7 +2282,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -3403,7 +3427,7 @@
   "data_afirmacao": "2026-10-06",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Posts distorcem matéria de 2025 para alegar que governo Lula quer acabar com o Bolsa Família",
+  "titulo": "Posts distorcem matéria de 2025 para alegar que governo Lula quer ...",
   "data_checagem": "2026-10-19",
   "url": "https://checamos.afp.com/doc.afp.com.D3RQ9WF"
  },
@@ -3427,7 +3451,7 @@
   "data_afirmacao": "2026-10-14",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Revista IstoÉ não publicou capa com Flávio Bolsonaro como “anti-Lula”; posts manipulam edição de 2017",
+  "titulo": "Revista IstoÉ não publicou capa com Flávio Bolsonaro como “anti ...",
   "data_checagem": "2026-10-19",
   "url": "https://checamos.afp.com/doc.afp.com.D3Q24CQ"
  },
@@ -7440,6 +7464,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Venezuela ACUSA LULA de Golpe de Estado. O governo Que está aí não foi eleito. O Brasil não esperava essa resposta da Venezuela",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Fala de porta-voz venezuelano sobre golpe é de 2017, e não de 2026",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.htm?t={seek_to_second_number}",
   "termo": "Lula",
   "afirmacao": "Lula diz que mulheres e negros são incompetentes para ocupar cargos no governo",
@@ -7546,6 +7582,18 @@
   "titulo": "O Globo não noticiou que Flávio Bolsonaro fugiu do Brasil vestido de mulher",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/23/falso-flavio-bolsonaro-fuga-brasil-vestido-mulher-capa-globo.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/19/falso-lula-bloqueio-bolsa-familia-12-milhao-pessoas.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula bloqueou 1,2 milhão de beneficiários do Bolsa Família após as eleições",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Governo Lula não bloqueou Bolsa Família após eleições; vídeo é de 2023",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/19/falso-lula-bloqueio-bolsa-familia-12-milhao-pessoas.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.ghtm",
