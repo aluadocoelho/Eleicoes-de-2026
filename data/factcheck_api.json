@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://checamos.afp.com/doc.afp.com.E2Y89G3",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Vídeo mostra chegada de Flávio Bolsonaro ao Brasil em dezembro de 2026",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-16",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Vídeo não mostra retorno de Flávio Bolsonaro ao Brasil em ...",
+  "data_checagem": "2026-12-18",
+  "url": "https://checamos.afp.com/doc.afp.com.E2Y89G3"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.amp.htm",
   "termo": "Lula",
   "afirmacao": "Venezuela ACUSA LULA de Golpe de Estado. O governo Que está aí não foi eleito. O Brasil não esperava essa resposta da Venezuela",
@@ -1742,11 +1754,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -7618,6 +7630,18 @@
   "titulo": "Lula não nomeou o filho Lulinha para fiscalizar governo; entenda fala",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/10/desinformacao-enganoso-lula-nomeou-filho-lulinha-fiscalizar-governo.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/09/falso-cidades-lula-mais-votos-habitantes-fraude.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Lista mostra 10 cidades onde número de votos de Lula é maior do que o total de habitantes",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Lista de cidades com mais votos para Lula do que habitantes é falsa",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/09/falso-cidades-lula-mais-votos-habitantes-fraude.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/09/falso-cidades-lula-mais-votos-habitantes-fraude.ghtm",
