@@ -12,6 +12,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.amp.htm"
  },
  {
+  "id": "https://checamos.afp.com/doc.afp.com.E2VH8G3",
+  "termo": "Lula",
+  "afirmacao": "Lula discursa com o microfone desligado depois de pedir a palavra a Trump",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-16",
+  "checador": "AFP Checamos",
+  "selo": "Enganoso",
+  "titulo": "Microfone de Lula no G20 estava emitindo ruído, e não desligado",
+  "data_checagem": "2026-12-17",
+  "url": "https://checamos.afp.com/doc.afp.com.E2VH8G3"
+ },
+ {
   "id": "https://checamos.afp.com/doc.afp.com.E2U42CQ",
   "termo": "Lula",
   "afirmacao": "Vídeo mostra manifestação contra Tarcísio e Nunes na Paulista",
@@ -1706,11 +1718,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -2246,7 +2258,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
