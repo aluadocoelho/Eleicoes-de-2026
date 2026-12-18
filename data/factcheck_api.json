@@ -1,5 +1,53 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024/",
+  "termo": "Lula",
+  "afirmacao": "O mundo faz o L: Lula é aplaudido de pé pelos líderes dos países no G20",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-18",
+  "checador": "Aos Fatos",
+  "selo": "não_é_bem_assim",
+  "titulo": "Vídeo não mostra Lula sendo aplaudido no G20 de 2026; gravação ...",
+  "data_checagem": "2026-12-18",
+  "url": "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/lula-aulas-candomble-obrigatorias/",
+  "termo": "Lula",
+  "afirmacao": "Lula acaba de anunciar em seu perfil oficial aulas de candomblé e umbanda nas escolas a partir de 2027. Ele também ameaçou processar pais que forem contra a medida.",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-18",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "É falso post em que Lula diz que aulas de candomblé serão ...",
+  "data_checagem": "2026-12-18",
+  "url": "https://www.aosfatos.org/noticias/lula-aulas-candomble-obrigatorias/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/janja-excluida-foto-oficial-g20/",
+  "termo": "Lula",
+  "afirmacao": "Janja é excluída de foto oficial das primeiras-damas do G20",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-18",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "É falso que Janja foi excluída de foto oficial do G20",
+  "data_checagem": "2026-12-18",
+  "url": "https://www.aosfatos.org/noticias/janja-excluida-foto-oficial-g20/"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Governo Lula não cancelou Pé-de-Meia Universitário",
+  "data_checagem": "2026-12-18",
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.amp.htm"
+ },
+ {
   "id": "https://checamos.afp.com/doc.afp.com.E2Y89G3",
   "termo": "Flávio Bolsonaro",
   "afirmacao": "Vídeo mostra chegada de Flávio Bolsonaro ao Brasil em dezembro de 2026",
