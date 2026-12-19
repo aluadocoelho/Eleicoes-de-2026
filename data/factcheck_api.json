@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.amp.htm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Governo Lula não cancelou Pé-de-Meia Universitário",
+  "data_checagem": "2026-12-18",
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.amp.htm"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024/",
   "termo": "Lula",
   "afirmacao": "O mundo faz o L: Lula é aplaudido de pé pelos líderes dos países no G20",
@@ -7,7 +19,7 @@
   "data_afirmacao": "2026-12-18",
   "checador": "Aos Fatos",
   "selo": "não_é_bem_assim",
-  "titulo": "Vídeo não mostra Lula sendo aplaudido no G20 de 2026; gravação ...",
+  "titulo": "Vídeo não mostra Lula sendo aplaudido no G20 de 2026; gravação é de 2024",
   "data_checagem": "2026-12-18",
   "url": "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024/"
  },
@@ -19,7 +31,7 @@
   "data_afirmacao": "2026-12-18",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "É falso post em que Lula diz que aulas de candomblé serão ...",
+  "titulo": "É falso post em que Lula diz que aulas de candomblé serão obrigatórias",
   "data_checagem": "2026-12-18",
   "url": "https://www.aosfatos.org/noticias/lula-aulas-candomble-obrigatorias/"
  },
@@ -55,7 +67,7 @@
   "data_afirmacao": "2026-12-16",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Vídeo não mostra retorno de Flávio Bolsonaro ao Brasil em ...",
+  "titulo": "Vídeo não mostra retorno de Flávio Bolsonaro ao Brasil em dezembro de 2026; senador segue nos EUA",
   "data_checagem": "2026-12-18",
   "url": "https://checamos.afp.com/doc.afp.com.E2Y89G3"
  },
@@ -1802,11 +1814,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -7063,7 +7075,7 @@
   "data_afirmacao": "2026-10-20",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "É falso que o governador eleito do Maranhão tenha declarado apoio a Flávio Bolsonaro",
+  "titulo": "É falso que o governador eleito do Maranhão tenha declarado ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/flso-governador-eleito-mranhao-apoio-flavio-bolsonaro/"
  },
@@ -7524,6 +7536,18 @@
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "12 países não reconhecem vitória de Lula",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "É falso que grupo de 12 países não reconheceu reeleição de Lula",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.ghtm?t=%7Bseek_to_second_number%7D",
   "termo": "Lula",
   "afirmacao": "Venezuela ACUSA LULA de Golpe de Estado. O governo Que está aí não foi eleito. O Brasil não esperava essa resposta da Venezuela",
@@ -7750,6 +7774,18 @@
   "titulo": "Vereador usa imagens descontextualizadas para associar vitória de Lula a comemorações de traficantes",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-falso-ia-videos-vitoria-lula-traficantes-criminosos.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-enganoso-video-protesto-lula-gp-f1-sp-2022.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Lula é alvo de protesto no grande prêmio de F1 em Interlagos",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Vídeo de protesto contra Lula no GP de São Paulo da Fórmula 1 é de 2022",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-enganoso-video-protesto-lula-gp-f1-sp-2022.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-enganoso-video-protesto-lula-gp-f1-sp-2022.ghtm",
@@ -9478,6 +9514,30 @@
   "titulo": "Vídeo mostra carreata de Jair Bolsonaro em 2024, não de Flávio em 2026",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/08/31/desinformacao-video-jair-bolsonaro-2024-flavio-eleicoes-maceio-falso.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "Governo Lula não cancelou Pé-de-Meia Universitário",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.ghtm"
+ },
+ {
+  "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm",
+  "termo": "Lula",
+  "afirmacao": "12 países não reconhecem vitória de Lula",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "UOL Notícias",
+  "selo": "Falso",
+  "titulo": "É falso que grupo de 12 países não reconheceu reeleição de Lula",
+  "data_checagem": null,
+  "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm"
  },
  {
   "id": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.ghtm",
