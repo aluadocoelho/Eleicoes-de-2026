@@ -1802,7 +1802,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -7548,6 +7548,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.htm?t={seek_to_second_number}"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/10/falso-lula-corte-piso-salarial-enfermagem.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula cortou 30% dos repasses do piso salarial da enfermagem",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Governo Lula não cortou piso da enfermagem; portaria foi revogada",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/10/falso-lula-corte-piso-salarial-enfermagem.ghtm"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm",
   "termo": "Lula",
   "afirmacao": "Bloqueio de R$ 1,5 milhão da venda do tríplex do Guarujá para pagar Lula mostra que ele foi dono do imóvel",
@@ -7666,6 +7678,18 @@
   "titulo": "É falso que PF encerrou investigação sobre Flavio Bolsonaro e 'Dark Horse'",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/17/falso-marco-rubio-lula-conspiracao-eua-reuniao-ira.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Governo dos EUA afirma que Lula conspirou contra o país ao se reunir com o Irã",
+  "quem_disse": "Boatos de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "É falso que Rubio disse que Lula conspirou contra EUA ao se reunir com Irã",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/17/falso-marco-rubio-lula-conspiracao-eua-reuniao-ira.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/10/desinformacao-enganoso-lula-nomeou-filho-lulinha-fiscalizar-governo.ghtm",
@@ -8062,6 +8086,18 @@
   "titulo": "É falso que governo Lula anunciou recuo do fim da escala 6x1 após eleição",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/10/28/desinformacao-enganoso-governo-recuo-fim-escala-6x1-lula-vencer-eleicoes.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/10/27/video-de-calculo-de-votos-ignora-aumento-de-eleitores-no-segundo-turno.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Números não justificam vitória de Lula sobre Flávio",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Vídeo ignora votos brancos e nulos em conta para alegar fraude no 2º turno",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/10/27/video-de-calculo-de-votos-ignora-aumento-de-eleitores-no-segundo-turno.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/10/27/video-de-calculo-de-votos-ignora-aumento-de-eleitores-no-segundo-turno.ghtm",
