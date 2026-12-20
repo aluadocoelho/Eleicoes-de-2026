@@ -1814,11 +1814,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -6613,13 +6613,13 @@
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/pesquisa-quaest-lula-54-flavio-49-falso/",
-  "termo": "Flávio Bolsonaro",
+  "termo": "Lula",
   "afirmacao": "Quaest mostra Lula com 54% das intenções de voto contra 49% de Flávio Bolsonaro no segundo turno",
   "quem_disse": "Boatos de redes sociais",
   "data_afirmacao": "2026-10-21",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Postagens com falsa pesquisa Quaest têm resultado em que Lula e Flávio somam mais de 100%",
+  "titulo": "Postagens com falsa pesquisa Quaest têm resultado em que Lula e ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/pesquisa-quaest-lula-54-flavio-49-falso/"
  },
@@ -7582,6 +7582,18 @@
   "titulo": "Governo Lula não cortou piso da enfermagem; portaria foi revogada",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/12/10/falso-lula-corte-piso-salarial-enfermagem.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula vai confiscar dinheiro da população a partir do split payment",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Governo Lula não criará imposto nem confiscará dinheiro com split payment",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm?t=%7Bseek_to_second_number%7D",
