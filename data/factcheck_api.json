@@ -1814,11 +1814,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -7702,6 +7702,18 @@
   "titulo": "Governo Lula não bloqueou Bolsa Família após eleições; vídeo é de 2023",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/19/falso-lula-bloqueio-bolsa-familia-12-milhao-pessoas.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/19/falso-lula-bloqueio-bolsa-familia-12-milhao-pessoas.ghtm",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula bloqueou 1,2 milhão de beneficiários do Bolsa Família após as eleições",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Governo Lula não bloqueou Bolsa Família após eleições; vídeo é de 2023",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/19/falso-lula-bloqueio-bolsa-familia-12-milhao-pessoas.ghtm"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.ghtm",
