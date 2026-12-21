@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Vídeo recente mostra Flávio Bolsonaro desembarcando em SP",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-21",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Não é recente vídeo que mostra Flávio Bolsonaro desembarcando ...",
+  "data_checagem": "2026-12-21",
+  "url": "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.amp.htm",
   "termo": "Lula",
   "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
@@ -6274,6 +6286,18 @@
   "titulo": "Vídeo que mostra Flávio Bolsonaro chorando foi gravado antes do resultado das eleições",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/video-flavio-bolsonaro-chorando-fora-de-contexto/"
+ },
+ {
+  "id": "https://www.estadao.com.br/estadao-verifica/video-flavio-bolsonaro-chega-sao-paulo-enganoso/",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Flávio Bolsonaro chega em São Paulo.",
+  "quem_disse": "Boatos em redes sociais",
+  "data_afirmacao": "2026-12-21",
+  "checador": "Estadão",
+  "selo": "Enganoso",
+  "titulo": "Vídeo que mostra Flávio Bolsonaro chegando em São Paulo é de ...",
+  "data_checagem": null,
+  "url": "https://www.estadao.com.br/estadao-verifica/video-flavio-bolsonaro-chega-sao-paulo-enganoso/"
  },
  {
   "id": "https://www.estadao.com.br/estadao-verifica/video-enganoso-trump-ameaca-lula-maduro/",
