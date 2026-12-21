@@ -7111,7 +7111,7 @@
   "data_afirmacao": "2026-10-22",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "É falso que Flávio Bolsonaro tenha dito que 30 dias de férias é ‘um exagero’",
+  "titulo": "É falso que Flávio Bolsonaro tenha dito que 30 dias de férias é 'um ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/flavio-bolsonaro-ferias-trinta-dias-exagero-fake-news/"
  },
@@ -7267,7 +7267,7 @@
   "data_afirmacao": "2026-10-22",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Áudio que imita Lula xingando Roberta Luchsinger foi fabricado com inteligência artificial",
+  "titulo": "Áudio que imita Lula xingando Roberta Luchsinger foi fabricado ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/falso-audio-imita-lula-xingando-roberta-luchsinger-ia/"
  },
@@ -7387,7 +7387,7 @@
   "data_afirmacao": "2026-10-22",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "É antigo o vídeo em que Lula relata ter passado mal e ficado preocupado com resultados de exames",
+  "titulo": "É antigo o vídeo em que Lula relata ter passado mal e ficado ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/e-falso-que-lula-tenha-passado-mal-e-ficado-preocupado-com-resultados-de-exames/"
  },
@@ -7618,6 +7618,18 @@
   "titulo": "Bloqueio de R$ 1,5 milhão não prova que Lula era dono de tríplex",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/12/08/desinformacao-enganoso-bloqueio-15-milhao-venda-do-triplex-guaruja-lula.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Banco Central pretende lançar nota de R$ 100 com rosto de Lula estampado",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Casa da Moeda não pretende lançar nota de R$ 100 com rosto de Lula",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm",
