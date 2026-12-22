@@ -7,7 +7,7 @@
   "data_afirmacao": "2026-12-21",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "Não é recente vídeo que mostra Flávio Bolsonaro desembarcando ...",
+  "titulo": "Não é recente vídeo que mostra Flávio Bolsonaro desembarcando em SP",
   "data_checagem": "2026-12-21",
   "url": "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/"
  },
@@ -1826,11 +1826,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -6295,7 +6295,7 @@
   "data_afirmacao": "2026-12-21",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Vídeo que mostra Flávio Bolsonaro chegando em São Paulo é de ...",
+  "titulo": "Vídeo que mostra Flávio Bolsonaro chegando em São Paulo é de 2025",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/video-flavio-bolsonaro-chega-sao-paulo-enganoso/"
  },
@@ -7666,6 +7666,18 @@
   "titulo": "Casa da Moeda não pretende lançar nota de R$ 100 com rosto de Lula",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/12/04/falso-casa-moeda-lancamento-nota-r-100-rosto-lula.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula sugere troca de carne por insetos e vegetais em novo plano climático",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Plano Clima quer ampliar fontes de proteína, e não trocar carne por insetos",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.ghtm",
