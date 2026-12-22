@@ -1826,11 +1826,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -3079,7 +3079,7 @@
   "data_afirmacao": "2026-10-16",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Vídeo de 2024 sobre boletim médico de Lula circula fora de contexto às vésperas do segundo turno",
+  "titulo": "Vídeo de 2024 sobre boletim médico de Lula circula fora de ...",
   "data_checagem": "2026-10-23",
   "url": "https://checamos.afp.com/doc.afp.com.D4A47CQ"
  },
@@ -3103,7 +3103,7 @@
   "data_afirmacao": "2026-10-21",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Assessora econômica de Flávio Bolsonaro não disse que vai acabar com o Bolsa Família; vídeo foi manipulado por IA",
+  "titulo": "Assessora econômica de Flávio Bolsonaro não disse que vai ...",
   "data_checagem": "2026-10-23",
   "url": "https://checamos.afp.com/doc.afp.com.D49V2WE"
  },
@@ -7558,6 +7558,18 @@
   "titulo": "Postagem engana ao listar políticas públicas adotadas no governo ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "12 países não reconhecem vitória de Lula",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "É falso que grupo de 12 países não reconheceu reeleição de Lula",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm",
