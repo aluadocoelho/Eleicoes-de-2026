@@ -2366,7 +2366,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/derrotado-flavio-mente-sugerir-eleicao-fraudada/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "O ministro da Suprema Corte, pela primeira vez na história, ex-advogado do Lula, dá uma canetada a pedido de um ex-sócio dele e muda a regra do jogo no meio do jogo.",
+  "afirmacao": "Os nossos fiscais do PL foram retirados de dentro da sala-cofre a partir do momento que a seleção foi tomada.",
   "quem_disse": "Flávio Bolsonaro",
   "data_afirmacao": "2026-10-26",
   "checador": "Aos Fatos",
@@ -2539,7 +2539,7 @@
   "data_afirmacao": "2026-10-23",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Checamos Lula e Flávio Bolsonaro no último debate antes do 2° turno",
+  "titulo": "Checamos Lula e Flávio Bolsonaro no último debate antes do 2 ...",
   "data_checagem": "2026-10-24",
   "url": "https://checamos.afp.com/doc.afp.com.D4C2963"
  },
@@ -2551,7 +2551,7 @@
   "data_afirmacao": "2026-10-22",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Vídeo não mostra ameaça de prefeito a indígenas para voto em Lula, mas por fim de protesto em junho de 2026",
+  "titulo": "Vídeo não mostra ameaça de prefeito a indígenas para voto em ...",
   "data_checagem": "2026-10-24",
   "url": "https://checamos.afp.com/doc.afp.com.D4BQ6CR"
  },
@@ -7596,6 +7596,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/12/17/video-falso-porta-voz-venezuela-golpe-de-estado-2017-temer-lula.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/11/enganoso-lula-admite-quebrou-brasil-corte-programas-sociais.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Lula confessa que quebrou o país e que vai cortar programas sociais",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Lula não disse que 'quebrou o país' e vai cortar programas sociais",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/11/enganoso-lula-admite-quebrou-brasil-corte-programas-sociais.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.htm?t={seek_to_second_number}",
   "termo": "Lula",
   "afirmacao": "Lula diz que mulheres e negros são incompetentes para ocupar cargos no governo",
@@ -7618,6 +7630,18 @@
   "titulo": "Governo Lula não cortou piso da enfermagem; portaria foi revogada",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/12/10/falso-lula-corte-piso-salarial-enfermagem.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-inss-pente-fino-aposentadorias-lula.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "INSS fez pente-fino após reeleição de Lula e obrigou aposentados a devolver dinheiro de aposentadorias",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "INSS não revisou aposentadorias após reeleição de Lula; vídeo é de 2016",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-inss-pente-fino-aposentadorias-lula.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-governo-lula-imposto-confisco-dinheiro-split-payment.ghtm?t=%7Bseek_to_second_number%7D",
