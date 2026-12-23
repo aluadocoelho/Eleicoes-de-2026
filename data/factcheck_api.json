@@ -1,5 +1,65 @@
 [
  {
+  "id": "https://www.aosfatos.org/noticias/lula-pobre-nao-tem-onde-dormir-que-durma-na-rua/",
+  "termo": "Lula",
+  "afirmacao": "Lula diz que se pobre não tem onde dormir, que durma na rua!",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-23",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "Lula não disse que 'se pobre não tem onde dormir, que durma na rua'",
+  "data_checagem": "2026-12-23",
+  "url": "https://www.aosfatos.org/noticias/lula-pobre-nao-tem-onde-dormir-que-durma-na-rua/"
+ },
+ {
+  "id": "https://www.aosfatos.org/noticias/janja-compra-casa-luxo-beira-mar/",
+  "termo": "Lula",
+  "afirmacao": "Janja surpreende a nuncia compra de mansão de frente para o mar",
+  "quem_disse": "desinformação",
+  "data_afirmacao": "2026-12-23",
+  "checador": "Aos Fatos",
+  "selo": "falso",
+  "titulo": "É falso que Janja anunciou compra de casa de luxo à beira-mar",
+  "data_checagem": "2026-12-23",
+  "url": "https://www.aosfatos.org/noticias/janja-compra-casa-luxo-beira-mar/"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.E3BY464",
+  "termo": "Lula",
+  "afirmacao": "Janja surpreende ao comprar casa de luxo de frente para o mar",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-17",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Vídeo sobre suposta mansão comprada por Janja é montagem com ...",
+  "data_checagem": "2026-12-23",
+  "url": "https://checamos.afp.com/doc.afp.com.E3BY464"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.E3BK3WG",
+  "termo": "Lula",
+  "afirmacao": "Bolsa Família era 600 reais, caiu para 400 e agora será excluído",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-20",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Entrevista de Alckmin em 2022 circula falsamente como anúncio do ...",
+  "data_checagem": "2026-12-23",
+  "url": "https://checamos.afp.com/doc.afp.com.E3BK3WG"
+ },
+ {
+  "id": "https://checamos.afp.com/doc.afp.com.E3BH7CQ",
+  "termo": "Lula",
+  "afirmacao": "Político ri de Lula durante cúpula do G20",
+  "quem_disse": "Várias fontes",
+  "data_afirmacao": "2026-12-18",
+  "checador": "AFP Checamos",
+  "selo": "Falso",
+  "titulo": "Vídeo de político suíço rindo não tem relação com Lula nem com ...",
+  "data_checagem": "2026-12-23",
+  "url": "https://checamos.afp.com/doc.afp.com.E3BH7CQ"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/",
   "termo": "Flávio Bolsonaro",
   "afirmacao": "Vídeo recente mostra Flávio Bolsonaro desembarcando em SP",
@@ -1826,11 +1886,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
