@@ -7,7 +7,7 @@
   "data_afirmacao": "2026-12-23",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "Lula não disse que 'se pobre não tem onde dormir, que durma na rua'",
+  "titulo": "Lula não disse que ‘se pobre não tem onde dormir, que durma na rua’",
   "data_checagem": "2026-12-23",
   "url": "https://www.aosfatos.org/noticias/lula-pobre-nao-tem-onde-dormir-que-durma-na-rua/"
  },
@@ -1886,7 +1886,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
@@ -2551,7 +2551,7 @@
   "data_afirmacao": "2026-10-21",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "É falso áudio em que Lula xinga Roberta Luchsinger; conteúdo foi criado com IA",
+  "titulo": "É falso áudio em que Lula xinga Roberta Luchsinger; conteúdo foi ...",
   "data_checagem": "2026-10-25",
   "url": "https://checamos.afp.com/doc.afp.com.D4C32NQ"
  },
@@ -7363,7 +7363,7 @@
   "data_afirmacao": "2026-10-25",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Não há indício de que membro da equipe de Flávio tenha falado sobre cortes sociais com ACM Neto",
+  "titulo": "Não há indício de que membro da equipe de Flávio tenha falado ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/falso-audio-equipe-flavio-bolsonaro-corte-bolsa-familia/"
  },
@@ -7618,6 +7618,18 @@
   "titulo": "Postagem engana ao listar políticas públicas adotadas no governo ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/16-motivos-para-votar-no-lula-acoes-de-bolsonaro-enganoso/"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Governo Lula não cancelou Pé-de-Meia Universitário",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm?t=%7Bseek_to_second_number%7D",
