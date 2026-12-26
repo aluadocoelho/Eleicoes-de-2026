@@ -7908,6 +7908,18 @@
   "url": "https://www.bol.uol.com.br/noticias/2026/11/17/falso-marco-rubio-lula-conspiracao-eua-reuniao-ira.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/10/desinformacao-enganoso-lula-nomeou-filho-lulinha-fiscalizar-governo.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Lula",
+  "afirmacao": "Lula disse que nomeou filho Lulinha para fiscalizar governo",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Falso",
+  "titulo": "Lula não nomeou o filho Lulinha para fiscalizar governo; entenda fala",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/10/desinformacao-enganoso-lula-nomeou-filho-lulinha-fiscalizar-governo.ghtm?t=%7Bseek_to_second_number%7D"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/10/desinformacao-enganoso-lula-nomeou-filho-lulinha-fiscalizar-governo.ghtm",
   "termo": "Lula",
   "afirmacao": "Lula disse que nomeou filho Lulinha para fiscalizar governo",
