@@ -1,5 +1,41 @@
 [
  {
+  "id": "https://observador.pt/factchecks/fact-check-lula-aprovou-lei-que-corta-no-subsidio-pago-a-familiares-de-reclusos-apos-ter-sido-reeleito/",
+  "termo": "Lula",
+  "afirmacao": "Lula sanciona lei que corta auxílio-reclusão e revolta eleitores",
+  "quem_disse": "Utilizador do Facebook",
+  "data_afirmacao": "2026-10-29",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Lula cortou subsídio a familiares de presos após eleição?",
+  "data_checagem": "2026-12-26",
+  "url": "https://observador.pt/factchecks/fact-check-lula-aprovou-lei-que-corta-no-subsidio-pago-a-familiares-de-reclusos-apos-ter-sido-reeleito/"
+ },
+ {
+  "id": "https://observador.pt/factchecks/fact-check-jornal-globo-publicou-imagens-de-flavio-bolsonaro-a-fugir-do-brasil-vestido-de-mulher/",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "\"Interpol identifica vestido usado por Flávio Bolsonaro na fuga para a Argentina\".",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-11-20",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Globo mostra imagens de Bolsonaro de vestido em fuga?",
+  "data_checagem": "2026-12-26",
+  "url": "https://observador.pt/factchecks/fact-check-jornal-globo-publicou-imagens-de-flavio-bolsonaro-a-fugir-do-brasil-vestido-de-mulher/"
+ },
+ {
+  "id": "https://observador.pt/factchecks/fact-check-fotografia-mostra-o-presidente-argentino-a-rir-se-de-lula-da-silva-durante-encontro-do-mercosul/",
+  "termo": "Lula",
+  "afirmacao": "A imagem é real. Milei ri e zomba de Lula, que estava ocupado vomitando e soltando suas fanfarronices durante a mais recente reunião dos líderes do MERCOSUL",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-12-06",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Fact Check. Fotografia mostra o Presidente argentino a rir-se de ...",
+  "data_checagem": "2026-12-26",
+  "url": "https://observador.pt/factchecks/fact-check-fotografia-mostra-o-presidente-argentino-a-rir-se-de-lula-da-silva-durante-encontro-do-mercosul/"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/lula-pobre-nao-tem-onde-dormir-que-durma-na-rua/",
   "termo": "Lula",
   "afirmacao": "Lula diz que se pobre não tem onde dormir, que durma na rua!",
@@ -1886,7 +1922,7 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Submetemos o conjunto de 499.205 seções eleitorais ao teste forense do primeiro dígito significativo de Benford, uma ferramenta matemática consagrada internacionalmente para detectar manipulação",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
