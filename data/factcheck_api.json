@@ -7,7 +7,7 @@
   "data_afirmacao": "2026-10-29",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Lula cortou subsídio a familiares de presos após eleição?",
+  "titulo": "Fact Check. Lula aprovou lei que corta no subsídio pago a familiares de reclusos após ter sido reeleito?",
   "data_checagem": "2026-12-26",
   "url": "https://observador.pt/factchecks/fact-check-lula-aprovou-lei-que-corta-no-subsidio-pago-a-familiares-de-reclusos-apos-ter-sido-reeleito/"
  },
@@ -19,7 +19,7 @@
   "data_afirmacao": "2026-11-20",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Globo mostra imagens de Bolsonaro de vestido em fuga?",
+  "titulo": "Fact Check. Jornal Globo publicou imagens de Flávio Bolsonaro a fugir do Brasil vestido de mulher?",
   "data_checagem": "2026-12-26",
   "url": "https://observador.pt/factchecks/fact-check-jornal-globo-publicou-imagens-de-flavio-bolsonaro-a-fugir-do-brasil-vestido-de-mulher/"
  },
@@ -31,7 +31,7 @@
   "data_afirmacao": "2026-12-06",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. Fotografia mostra o Presidente argentino a rir-se de ...",
+  "titulo": "Fact Check. Fotografia mostra o Presidente argentino a rir-se de Lula da Silva durante encontro do Mercosul?",
   "data_checagem": "2026-12-26",
   "url": "https://observador.pt/factchecks/fact-check-fotografia-mostra-o-presidente-argentino-a-rir-se-de-lula-da-silva-durante-encontro-do-mercosul/"
  },
@@ -2143,7 +2143,7 @@
   "data_afirmacao": "2026-10-28",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "Vídeo não prova que Lula teve 165 mil votos de origem não identificada",
+  "titulo": "Vídeo não prova que Lula teve 165 mil votos de origem não ...",
   "data_checagem": "2026-10-28",
   "url": "https://www.aosfatos.org/noticias/lula-165-mil-votos-origem-nao-identificada/"
  },
@@ -2155,7 +2155,7 @@
   "data_afirmacao": "2026-10-28",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "Governo Lula não suspendeu pagamento de dezembro do Gás do Povo",
+  "titulo": "Governo Lula não suspendeu pagamento de dezembro do Gás do ...",
   "data_checagem": "2026-10-28",
   "url": "https://www.aosfatos.org/noticias/governo-lula-pagamento-dezembro-gas-do-povo/"
  },
@@ -2167,7 +2167,7 @@
   "data_afirmacao": "2026-10-28",
   "checador": "Aos Fatos",
   "selo": "falso",
-  "titulo": "É falso que governo prometeu R$ 5.000, mas só vai pagar R$ 363 no Pix MEI",
+  "titulo": "É falso que governo prometeu R$ 5.000, mas só vai pagar R$ 363 ...",
   "data_checagem": "2026-10-28",
   "url": "https://www.aosfatos.org/noticias/governo-5000-mas-so-vai-pagar-363-pix-mei/"
  },
@@ -2263,7 +2263,7 @@
   "data_afirmacao": "2026-10-27",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Flávio Bolsonaro nos Estados Unidos: vídeos antigos servem como combustível para desinformação",
+  "titulo": "Flávio Bolsonaro nos Estados Unidos: vídeos antigos servem como ...",
   "data_checagem": "2026-10-28",
   "url": "https://checamos.afp.com/doc.afp.com.D4QM7ZQ"
  },
@@ -6643,7 +6643,7 @@
   "data_afirmacao": "2026-10-28",
   "checador": "Estadão",
   "selo": "Falso",
-  "titulo": "Nikolas divulga vídeo de presos comemorando gol e sugere que é festa por Lula",
+  "titulo": "Nikolas divulga vídeo de presos comemorando gol e sugere que é ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/presidio-comemora-reeleicao-lula-falso/"
  },
@@ -6991,7 +6991,7 @@
   "data_afirmacao": "2026-10-28",
   "checador": "Estadão",
   "selo": "Enganoso",
-  "titulo": "Fala de Lula sobre Brasil não poder viver ‘eternamente’ do Bolsa Família é de 2025, não recente",
+  "titulo": "Fala de Lula sobre Brasil não poder viver 'eternamente' do Bolsa ...",
   "data_checagem": null,
   "url": "https://www.estadao.com.br/estadao-verifica/lula-brasil-nao-pode-viver-eternamente-bolsa-familia-enganoso/"
  },
@@ -8074,6 +8074,18 @@
   "titulo": "É falso que relatório prove vitória de Flávio Bolsonaro até as 17h",
   "data_checagem": null,
   "url": "https://www.bol.uol.com.br/noticias/2026/11/05/e-falso-que-flavio-bolsonaro-era-presidente-eleito-as-17h.ghtm"
+ },
+ {
+  "id": "https://www.bol.uol.com.br/noticias/2026/11/04/trump-flavio-preso.ghtm?t=%7Bseek_to_second_number%7D",
+  "termo": "Flávio Bolsonaro",
+  "afirmacao": "Donald Trump declara saber que tentaram prender Flávio Bolsonaro",
+  "quem_disse": "Boato de internet",
+  "data_afirmacao": null,
+  "checador": "BOL - UOL",
+  "selo": "Distorcido",
+  "titulo": "Trump não disse que tentaram prender Flávio agora; fala confusa é de junho",
+  "data_checagem": null,
+  "url": "https://www.bol.uol.com.br/noticias/2026/11/04/trump-flavio-preso.ghtm?t=%7Bseek_to_second_number%7D"
  },
  {
   "id": "https://www.bol.uol.com.br/noticias/2026/11/04/trump-flavio-preso.ghtm",
