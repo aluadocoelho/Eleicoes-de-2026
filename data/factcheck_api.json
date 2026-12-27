@@ -1922,11 +1922,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
+  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "falso",
+  "selo": "não_é_bem_assim",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -2179,7 +2179,7 @@
   "data_afirmacao": "2026-10-04",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. Lula da Silva atirou bandeira do Brasil ao chão depois de votar na primeira volta das eleições?",
+  "titulo": "Fact Check. Lula da Silva atirou bandeira do Brasil ao chão depois ...",
   "data_checagem": "2026-10-28",
   "url": "https://observador.pt/factchecks/fact-check-lula-da-silva-atirou-bandeira-do-brasil-ao-chao-depois-de-votar-na-primeira-volta-das-eleicoes/"
  },
