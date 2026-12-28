@@ -1,5 +1,41 @@
 [
  {
+  "id": "https://observador.pt/factchecks/fact-check-presidente-brasileiro-lula-da-silva-prometeu-prisao-para-trabalhadores/",
+  "termo": "Lula",
+  "afirmacao": "\"E o nosso lema é o seguinte: para o povo trabalhador, a prisão; para o bandido, a proteção.\"",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-11-02",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Presidente Lula prometeu prisão para trabalhadores? – Observador",
+  "data_checagem": "2026-12-28",
+  "url": "https://observador.pt/factchecks/fact-check-presidente-brasileiro-lula-da-silva-prometeu-prisao-para-trabalhadores/"
+ },
+ {
+  "id": "https://observador.pt/factchecks/fact-check-mulher-de-lula-da-silva-foi-excluida-da-fotografia-oficial-das-primeiras-damas-no-g20/",
+  "termo": "Lula",
+  "afirmacao": "Na hora de dar palpite, a Janja aparece até sem ser chamada. Aí sai a foto das primeiras-damas e, pela primeira vez, o brasileiro tem que perguntar onde ela tá. Já já aparece alguém dizendo que foi uma ausência estratégica. Tão estratégica que a gente precisou dar zoom pra entender a estratégia.",
+  "quem_disse": "Utilizador do Facebook",
+  "data_afirmacao": "2026-12-15",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Mulher de Lula excluída de fotografia do G20?",
+  "data_checagem": "2026-12-28",
+  "url": "https://observador.pt/factchecks/fact-check-mulher-de-lula-da-silva-foi-excluida-da-fotografia-oficial-das-primeiras-damas-no-g20/"
+ },
+ {
+  "id": "https://observador.pt/factchecks/fact-check-lula-da-silva-foi-aplaudido-de-pe-no-ultimo-g20-nos-estados-unidos/",
+  "termo": "Lula",
+  "afirmacao": "Lula chega ao G20 e é aplaudido de pé pelos líderes dos países.",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-12-14",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Fact Check. Lula da Silva foi aplaudido de pé no último G20 nos ...",
+  "data_checagem": "2026-12-28",
+  "url": "https://observador.pt/factchecks/fact-check-lula-da-silva-foi-aplaudido-de-pe-no-ultimo-g20-nos-estados-unidos/"
+ },
+ {
   "id": "https://observador.pt/factchecks/fact-check-lula-aprovou-lei-que-corta-no-subsidio-pago-a-familiares-de-reclusos-apos-ter-sido-reeleito/",
   "termo": "Lula",
   "afirmacao": "Lula sanciona lei que corta auxílio-reclusão e revolta eleitores",
@@ -1975,7 +2011,7 @@
   "data_afirmacao": "2026-09-28",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. Claques dos dois maiores clubes brasileiros protestam contra Lula e PT após proibição de apostas?",
+  "titulo": "Claques protestam contra Lula da Silva, que proibiu bets?",
   "data_checagem": "2026-10-29",
   "url": "https://observador.pt/factchecks/fact-check-claques-dos-dois-maiores-clubes-brasileiros-protestam-contra-lula-e-pt-apos-proibicao-de-apostas/"
  },
@@ -2059,7 +2095,7 @@
   "data_afirmacao": "2026-10-27",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Lula não cortou 6 bilhões da Saúde e Educação após ser reeleito; reportagem viral é de 2024",
+  "titulo": "Lula não cortou 6 bilhões da Saúde e Educação após ser reeleito ...",
   "data_checagem": "2026-10-29",
   "url": "https://checamos.afp.com/doc.afp.com.D4VF6NQ"
  },
@@ -2071,7 +2107,7 @@
   "data_afirmacao": "2026-10-25",
   "checador": "AFP Checamos",
   "selo": "Falso",
-  "titulo": "Lula teve 165 mil votos sem origem? Vídeo desinforma ao comparar painéis durante interrupção da apuração",
+  "titulo": "Lula teve 165 mil votos sem origem? Vídeo desinforma ao comparar ...",
   "data_checagem": "2026-10-29",
   "url": "https://checamos.afp.com/doc.afp.com.D4VB69G"
  },
