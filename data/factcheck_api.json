@@ -1922,11 +1922,11 @@
  {
   "id": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/",
   "termo": "Flávio Bolsonaro",
-  "afirmacao": "Mais de 8,6 milhões de votos foram emitidos sem verificação biométrica digital, quase o dobro da diferença que decidiu a Presidência.",
+  "afirmacao": "Os dados foram sonegados da sociedade por 72 horas",
   "quem_disse": "desinformação",
   "data_afirmacao": "2026-10-29",
   "checador": "Aos Fatos",
-  "selo": "não_é_bem_assim",
+  "selo": "falso",
   "titulo": "Relatório apócrifo distorce microdados do TSE para alegar fraude ...",
   "data_checagem": "2026-10-29",
   "url": "https://www.aosfatos.org/noticias/relatorio-fraude-eleitoral-distorce-dados-omite-fatos/"
@@ -1951,7 +1951,7 @@
   "data_afirmacao": "2026-09-28",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. Papa Leão XIV mandou \"recado\" a Flávio Bolsonaro com frase sobre \"invocar o nome de Deus para legitimar a violência\"?",
+  "titulo": "Fact Check. Papa Leão XIV mandou \"recado\" a Flávio Bolsonaro ...",
   "data_checagem": "2026-10-29",
   "url": "https://observador.pt/factchecks/fact-check-papa-leao-xiv-mandou-recado-a-flavio-bolsonaro-com-frase-sobre-invocar-o-nome-de-deus-para-legitimar-a-violencia/"
  },
@@ -1963,7 +1963,7 @@
   "data_afirmacao": "2026-10-12",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Fact Check. Mulher foi gravada a cheirar \"pó\" durante manifestação pró-Lula da Silva?",
+  "titulo": "Fact Check. Mulher foi gravada a cheirar \"pó\" durante manifestação ...",
   "data_checagem": "2026-10-29",
   "url": "https://observador.pt/factchecks/fact-check-mulher-foi-gravada-a-cheirar-po-durante-manifestacao-pro-lula-da-silva/"
  },
