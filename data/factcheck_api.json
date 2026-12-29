@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://observador.pt/factchecks/fact-check-lula-da-silva-anunciou-ensino-de-religioes-de-matriz-africana-nas-escolas-em-2027/",
+  "termo": "Lula",
+  "afirmacao": "“Lula acaba de anunciar em seu perfil oficial aulas de candomblé e umbanda nas escolas a partir de 2027 e punição criminal para os pais que recusarem”",
+  "quem_disse": "Utilizador de Facebook",
+  "data_afirmacao": "2026-12-08",
+  "checador": "Observador",
+  "selo": "Errado",
+  "titulo": "Fact Check. Lula da Silva anunciou ensino obrigatório de religiões ...",
+  "data_checagem": "2026-12-29",
+  "url": "https://observador.pt/factchecks/fact-check-lula-da-silva-anunciou-ensino-de-religioes-de-matriz-africana-nas-escolas-em-2027/"
+ },
+ {
   "id": "https://observador.pt/factchecks/fact-check-presidente-brasileiro-lula-da-silva-prometeu-prisao-para-trabalhadores/",
   "termo": "Lula",
   "afirmacao": "\"E o nosso lema é o seguinte: para o povo trabalhador, a prisão; para o bandido, a proteção.\"",
@@ -7,7 +19,7 @@
   "data_afirmacao": "2026-11-02",
   "checador": "Observador",
   "selo": "Errado",
-  "titulo": "Presidente Lula prometeu prisão para trabalhadores? – Observador",
+  "titulo": "Presidente Lula prometeu prisão para trabalhadores?",
   "data_checagem": "2026-12-28",
   "url": "https://observador.pt/factchecks/fact-check-presidente-brasileiro-lula-da-silva-prometeu-prisao-para-trabalhadores/"
  },
