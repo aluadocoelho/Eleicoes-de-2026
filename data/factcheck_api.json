@@ -504,6 +504,18 @@
   "url": "https://checamos.afp.com/doc.afp.com.E24M7KE"
  },
  {
+  "id": "https://www.fastcheck.cl/2026/12/09/javier-milei-no-se-rio-de-lula-da-silva-en-la-cumbre-del-mercosur-imagen-fue-generada-con-inteligencia-artificial/",
+  "termo": "Lula",
+  "afirmacao": "No es real que Javier Milei se rio de Lula da Silva en la Cumbre del Mercosur: imagen fue generada con Inteligencia Artificial",
+  "quem_disse": null,
+  "data_afirmacao": null,
+  "checador": "Fast Check CL",
+  "selo": "Falso",
+  "titulo": "No es real que Javier Milei se rio de Lula da Silva en la Cumbre del ...",
+  "data_checagem": "2026-12-09",
+  "url": "https://www.fastcheck.cl/2026/12/09/javier-milei-no-se-rio-de-lula-da-silva-en-la-cumbre-del-mercosur-imagen-fue-generada-con-inteligencia-artificial/"
+ },
+ {
   "id": "https://www.bol.uol.com.br/noticias/2026/12/09/falso-inss-pente-fino-aposentadorias-lula.amp.htm",
   "termo": "Lula",
   "afirmacao": "INSS fez pente-fino após reeleição de Lula e obrigou aposentados a devolver dinheiro de aposentadorias",
@@ -1188,6 +1200,18 @@
   "url": "https://observador.pt/factchecks/fact-check-donald-trump-recebeu-flavio-bolsonaro-nos-eua-apos-as-eleicoes-brasileiras/"
  },
  {
+  "id": "https://www.newtral.es/lula-sanchez-espana/20261114/",
+  "termo": "Lula",
+  "afirmacao": "Lula da Silva ya está en Madrid para apoyar a Pedro Sánchez en la campaña electoral.",
+  "quem_disse": null,
+  "data_afirmacao": null,
+  "checador": "Newtral",
+  "selo": "Falso",
+  "titulo": "El vídeo de Lula con Sánchez es antiguo, aún no está en España",
+  "data_checagem": "2026-11-14",
+  "url": "https://www.newtral.es/lula-sanchez-espana/20261114/"
+ },
+ {
   "id": "https://www.aosfatos.org/noticias/reportagem-pente-fino-inss-2016/",
   "termo": "Lula",
   "afirmacao": "Lula começou a trabalhar pelo povo! Pente fino no INSS aposentado tem que devolver dinheiro das aposentadoria.",
@@ -1222,6 +1246,18 @@
   "titulo": "É falso que Lula foi retirado da foto oficial de líderes na COP31",
   "data_checagem": "2026-11-13",
   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/12/desinformacao-falso-video-lula-retirado-foto-lideres-cop31-turquia.amp.htm"
+ },
+ {
+  "id": "https://maldita.es/desinfo/20261113/el-diputado-federal-brasileno-andre-janones-ha-confirmado-que-embarca-este-domingo-hacia-madrid-para-ayudar-a-pedro-sanchez-en-las-elecciones-generales-del-29-de-noviembre/",
+  "termo": "Lula",
+  "afirmacao": "El diputado federal brasileño André Janones ha confirmado que embarca este domingo hacia Madrid para ayudar a Pedro Sánchez en las elecciones generales del 29 de noviembre",
+  "quem_disse": null,
+  "data_afirmacao": null,
+  "checador": "Maldita.es",
+  "selo": "Contexto",
+  "titulo": "Qué sabemos sobre la supuesta colaboración del diputado ...",
+  "data_checagem": "2026-11-13",
+  "url": "https://maldita.es/desinfo/20261113/el-diputado-federal-brasileno-andre-janones-ha-confirmado-que-embarca-este-domingo-hacia-madrid-para-ayudar-a-pedro-sanchez-en-las-elecciones-generales-del-29-de-noviembre/"
  },
  {
   "id": "https://checamos.afp.com/doc.afp.com.D7EX49M",
@@ -1654,6 +1690,18 @@
   "titulo": "Bahia registrou 4.190 votos na prorrogação do segundo turno, não ...",
   "data_checagem": "2026-11-04",
   "url": "https://www.aosfatos.org/noticias/bahia-votos-prorrogacao-do-segundo-turno/"
+ },
+ {
+  "id": "https://verifica.efe.com/lula-censura-oposicion-redes-sociales/",
+  "termo": "Lula",
+  "afirmacao": "El recién reelecto presidente de Brasil, Luiz Inácio Lula da Silva, dijo que regulará las redes sociales para censurar a su oposición.",
+  "quem_disse": null,
+  "data_afirmacao": null,
+  "checador": "EFE Verifica",
+  "selo": "Falso.",
+  "titulo": "Lula no ha anunciado que va censurar a su oposición en redes ...",
+  "data_checagem": "2026-11-04",
+  "url": "https://verifica.efe.com/lula-censura-oposicion-redes-sociales/"
  },
  {
   "id": "https://observador.pt/factchecks/fact-check-flavio-bolsonaro-chorou-apos-resultados-das-eleicoes-no-brasil/",
@@ -11530,6 +11578,18 @@
   "titulo": "Flávio foi filiado ao Missão, mas conseguiu registrar candidatura pelo PL",
   "data_checagem": null,
   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/08/20/candidatura-tse-pl-flavio-bolsonaro-filiacao-missao.ghtm"
+ },
+ {
+  "id": "https://cotejo.info/2026/11/falso-inician-saqueos-en-brasil-bajo-gestion-de-lula/",
+  "termo": "Lula",
+  "afirmacao": "Es falso que iniciaron saqueos en Brasil bajo la gestión de Lula",
+  "quem_disse": "Mensaje viral",
+  "data_afirmacao": "2026-11-27",
+  "checador": "Cotejo.info",
+  "selo": "Falso",
+  "titulo": "Es falso que iniciaron saqueos en Brasil bajo la gestión de Lula",
+  "data_checagem": null,
+  "url": "https://cotejo.info/2026/11/falso-inician-saqueos-en-brasil-bajo-gestion-de-lula/"
  },
  {
   "id": "https://cotejo.info/2026/10/falso-lula-no-anuncio-prohibicion-facebook-tiktok-instagram-twitter/",
